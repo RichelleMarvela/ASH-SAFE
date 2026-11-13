@@ -1,0 +1,5 @@
+# keep bytes identical on every OS (identity hashes are computed over file contents)
+*.json -text
+*.csv -text
+*.ipynb -text
+*.py -text
