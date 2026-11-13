@@ -1,0 +1,28 @@
+# --- raw dataset (each teammate has their own copy; copy it WITH file modification times) ---
+GuidedSAM-Plume_Dataset/
+
+# --- regenerable by notebook 03 (deterministic from the raw dataset) ---
+preprocessing_output/
+ashsafe_v2_output/
+
+# --- old / archived material ---
+backup/
+
+# --- model weights: too large for plain git (GitHub rejects > 100 MB). Distributed as Release assets, see README ---
+*.pth
+*.pt
+*.onnx
+experiments/_smoke/
+experiments/_quick/
+results/_smoke_final_evaluation/
+results/_quick_final_evaluation/
+
+# --- python / jupyter noise ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- markdown reports/readmes not wanted in the repo (per owner) ---
+*.md

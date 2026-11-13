@@ -1,0 +1,66 @@
+seq_a,seq_b,volcano,same_camera,gap_min,visual_dist,linked,evidence_level,evidence
+Sakurajima_2019_Analysis_Allan_P45,Sakurajima_2019_Paper_Carolina_I_bis,Sakurajima,False,,1.28,True,PROBABLE,near_duplicate_scene_d=1.3<=6
+Sabancaya_S48,Sabancaya_S49,Sabancaya,True,6.3,4.24,True,PROBABLE,"mtime_gap=6.3min<=30 (file time plausible, unverified; time-only); visual_d=4.2<=12&gap=6.3min<=90; near_duplicate_scene_d=4.2<=6"
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,Stromboli,True,2.5,5.97,True,CONFIRMED,exif_gap=2.5min<=45; name_sibling(exif_gap=2.5min); visual_d=6.0<=12&gap=2.5min<=90; near_duplicate_scene_d=6.0<=6
+Sabancaya_S4,Sabancaya_S5,Sabancaya,True,36.2,9.78,True,PROBABLE,visual_d=9.8<=12&gap=36.2min<=90
+Stromboli_2025_A2C3_STR-20250926_6a,Stromboli_2025_A2C3_STR-20250926_6b,Stromboli,True,,10.13,True,PROBABLE,name_sibling(visual_d=10.1)
+Sabancaya_S31,Sabancaya_S35,Sabancaya,True,27.8,10.67,True,PROBABLE,"mtime_gap=27.8min<=30 (file time plausible, unverified; time-only); visual_d=10.7<=12&gap=27.8min<=90"
+Stromboli_2025_A2C3_STR-20250926_6a,Stromboli_2025_A2C3_STR-20250926_6c,Stromboli,True,,10.8,True,PROBABLE,name_sibling(visual_d=10.8)
+Stromboli_2025_A2C3_STR-20250926_6b,Stromboli_2025_A2C3_STR-20250926_6c,Stromboli,True,,13.23,True,PROBABLE,name_sibling(visual_d=13.2)
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,Stromboli_2025_Sniffer+UV camera_STR-20250923_2,Stromboli,True,17.1,13.51,True,CONFIRMED,exif_gap=17.1min<=45
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,Stromboli_2025_Sniffer+UV camera_STR-20250923_2,Stromboli,True,20.8,13.78,True,CONFIRMED,exif_gap=20.8min<=45
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6a,Stromboli_2025_Sniffer+UV camera_STR-20250924_6b,Stromboli,True,3.0,14.6,True,CONFIRMED,exif_gap=3.0min<=45; name_sibling(exif_gap=3.0min)
+Sabancaya_S5,Sabancaya_S6,Sabancaya,True,6.3,15.7,True,PROBABLE,"mtime_gap=6.3min<=30 (file time plausible, unverified; time-only)"
+Sabancaya_S39,Sabancaya_S40,Sabancaya,True,7.1,15.9,True,PROBABLE,"mtime_gap=7.1min<=30 (file time plausible, unverified; time-only)"
+Sabancaya_S30,Sabancaya_S31,Sabancaya,True,5.8,18.48,True,PROBABLE,"mtime_gap=5.8min<=30 (file time plausible, unverified; time-only)"
+Sabancaya_S6,Sabancaya_S9,Sabancaya,True,25.8,18.66,True,PROBABLE,"mtime_gap=25.8min<=30 (file time plausible, unverified; time-only)"
+Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,Stromboli_2025_Sniffer+UV camera_STR-20250923_3b,Stromboli,True,5.3,19.05,True,CONFIRMED,exif_gap=5.3min<=45; name_sibling(exif_gap=5.3min)
+Sabancaya_S39,Sabancaya_S41,Sabancaya,True,16.0,23.63,True,PROBABLE,"mtime_gap=16.0min<=30 (file time plausible, unverified; time-only)"
+Sakurajima_2019_Paper_Carolina_I,Sakurajima_2019_Paper_Carolina_I_bis,Sakurajima,True,,23.88,True,PROBABLE,name_sibling(visual_d=23.9)
+Sabancaya_S40,Sabancaya_S41,Sabancaya,True,7.5,24.84,True,PROBABLE,"mtime_gap=7.5min<=30 (file time plausible, unverified; time-only)"
+Stromboli_2025_Sniffer+UV camera_STR-20250923_2,Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,Stromboli,True,18.7,35.07,True,CONFIRMED,exif_gap=18.7min<=45
+Stromboli_2025_A2C3_STR-20250924_4a,Stromboli_2025_A2C3_STR-20250924_4b,Stromboli,True,34.5,35.28,True,CONFIRMED,exif_gap=34.5min<=45; name_sibling(exif_gap=34.5min)
+Sabancaya_S26,Sabancaya_S27,Sabancaya,True,5.2,35.46,True,PROBABLE,"mtime_gap=5.2min<=30 (file time plausible, unverified; time-only)"
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,Stromboli,True,36.9,36.16,True,CONFIRMED,exif_gap=36.9min<=45
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,Stromboli,True,40.6,36.36,True,CONFIRMED,exif_gap=40.6min<=45
+Sabancaya_S26,Sabancaya_S28,Sabancaya,True,23.4,39.21,True,PROBABLE,"mtime_gap=23.4min<=30 (file time plausible, unverified; time-only)"
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,Stromboli_2025_Sniffer+UV camera_STR-20250923_3b,Stromboli,True,43.1,48.57,True,CONFIRMED,exif_gap=43.1min<=45
+Sabancaya_S28,Sabancaya_S31,Sabancaya,True,27.0,49.61,True,PROBABLE,"mtime_gap=27.0min<=30 (file time plausible, unverified; time-only)"
+Stromboli_2025_Sniffer+UV camera_STR-20250923_2,Stromboli_2025_Sniffer+UV camera_STR-20250923_3b,Stromboli,True,24.8,49.63,True,CONFIRMED,exif_gap=24.9min<=45
+Sabancaya_S28,Sabancaya_S30,Sabancaya,True,20.8,52.33,True,PROBABLE,"mtime_gap=20.8min<=30 (file time plausible, unverified; time-only)"
+Sabancaya_S27,Sabancaya_S28,Sabancaya,True,17.9,53.49,True,PROBABLE,"mtime_gap=17.9min<=30 (file time plausible, unverified; time-only)"
+Stromboli_2025_A2C3_STR-20250926_6c,Stromboli_2025_Sniffer only_STR-20250926_10,Stromboli,False,,9.87,False,,
+Stromboli_2025_A2C3_STR-20250926_6a,Stromboli_2025_Sniffer only_STR-20250926_10,Stromboli,False,,14.44,False,,
+Stromboli_2025_A2C3_STR-20250926_6b,Stromboli_2025_Sniffer only_STR-20250926_10,Stromboli,False,,15.09,False,,
+Sabancaya_S35,Sabancaya_S48,Sabancaya,True,93.8,15.58,False,,
+Stromboli_2025_A2C3_STR-20250923_2,Stromboli_2025_Sniffer+UV camera_STR-20250923_5,Stromboli,False,30.3,16.34,False,,
+Sabancaya_S4,Sabancaya_S6,Sabancaya,True,43.5,17.0,False,,
+Sabancaya_S31,Sabancaya_S48,Sabancaya,True,122.0,17.48,False,,
+Sabancaya_S35,Sabancaya_S49,Sabancaya,True,100.4,17.49,False,,
+Sakurajima_2019_Analysis_Allan_P45,Sakurajima_2019_Analysis_Allan_P47,Sakurajima,True,,18.24,False,,
+Sakurajima_2019_Analysis_Allan_P47,Sakurajima_2019_Paper_Carolina_I_bis,Sakurajima,False,,18.36,False,,
+Sabancaya_S11,Sabancaya_S39,Sabancaya,True,5609.2,19.07,False,,
+Stromboli_2025_A2C3_STR-20250922_1,Stromboli_2025_Sniffer+UV camera_STR-20250924_8,Stromboli,False,2861.8,19.35,False,,
+Sabancaya_S30,Sabancaya_S35,Sabancaya,True,35.4,19.37,False,,
+Sabancaya_S31,Sabancaya_S49,Sabancaya,True,128.6,19.55,False,,
+Stromboli_2025_A2C3_STR-20250924_3,Stromboli_2025_Sniffer+UV camera_STR-20250924_6a,Stromboli,False,44.3,21.15,False,,
+Sabancaya_S5,Sabancaya_S9,Sabancaya,True,32.6,21.31,False,,
+Sabancaya_S30,Sabancaya_S48,Sabancaya,True,129.5,21.8,False,,
+Sabancaya_S31,Sabancaya_S6,Sabancaya,True,5623.9,22.15,False,,
+Stromboli_2025_A2C3_STR-20250924_4b,Stromboli_2025_Sniffer+UV camera_STR-20250924_8,Stromboli,False,36.0,22.23,False,,
+Sakurajima_2019_Analysis_Allan_P47,Sakurajima_2019_Paper_Carolina_I,Sakurajima,False,,22.4,False,,
+Stromboli_2025_Sniffer only_STR-20250921_2,Stromboli_2025_Sniffer+UV camera_STR-20250924_8,Stromboli,False,4663.4,22.52,False,,
+Sabancaya_S31,Sabancaya_S5,Sabancaya,True,5630.7,22.86,False,,
+Sabancaya_S31,Sabancaya_S41,Sabancaya,True,79.0,23.12,False,,
+Sakurajima_2019_Analysis_Allan_P45,Sakurajima_2019_Paper_Carolina_I,Sakurajima,False,,23.38,False,,
+Sabancaya_S31,Sabancaya_S4,Sabancaya,True,5667.9,23.53,False,,
+Sakurajima_2019_Analysis_Allan_P1,Sakurajima_2019_Paper_Carolina_I,Sakurajima,False,,23.56,False,,
+Sabancaya_S30,Sabancaya_S49,Sabancaya,True,136.1,23.58,False,,
+Sabancaya_S11,Sabancaya_S40,Sabancaya,True,5616.6,23.6,False,,
+Sabancaya_S4,Sabancaya_S9,Sabancaya,True,69.9,24.48,False,,
+Sakurajima_2019_Analysis_Allan_P45,Sakurajima_2023_SAK5,Sakurajima,False,,24.6,False,,
+Sakurajima_2019_Paper_Carolina_I_bis,Sakurajima_2023_SAK5,Sakurajima,False,,24.62,False,,
+Sabancaya_S31,Sabancaya_S9,Sabancaya,True,5597.7,24.73,False,,
+Sabancaya_S35,Sabancaya_S41,Sabancaya,True,50.9,24.77,False,,
+Stromboli_2025_A2C3_STR-20250922_1,Stromboli_2025_Sniffer only_STR-20250921_2,Stromboli,False,1800.5,24.82,False,,
+Stromboli_2025_A2C3_STR-20250924_3,Stromboli_2025_Sniffer+UV camera_STR-20250924_6b,Stromboli,False,40.3,24.87,False,,

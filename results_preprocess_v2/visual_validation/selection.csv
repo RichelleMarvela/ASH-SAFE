@@ -1,0 +1,33 @@
+sheet,split,volcano,sequence,frame_id,source_resolution,why,raw_fg_px,processed_fg_px,backprojection_iou
+1,test,Eyjafjallajokull,Eyjafjallajokull_2010,00003,1440x810,test/Eyjafjallajokull: largest mask,449328,56785,0.9947
+1,test,Eyjafjallajokull,Eyjafjallajokull_2010,00006,1440x810,test/Eyjafjallajokull: median mask,416990,52708,0.994
+1,test,Sabancaya,Sabancaya_S1,00003,1920x1080,test/Sabancaya: largest mask,92335,6559,0.9822
+1,test,Sabancaya,Sabancaya_S1,00001,1920x1080,test/Sabancaya: median mask,24831,1768,0.9689
+1,test,Sakurajima,Sakurajima_2019_Analysis_Allan_P1,00005,1920x1080,test/Sakurajima: largest mask,537894,38266,0.9953
+1,test,Sakurajima,Sakurajima_2019_Analysis_Allan_P10,00004,1920x1080,test/Sakurajima: median mask,84876,6035,0.985
+2,test,Stromboli,Stromboli_2025_A2C3_STR-20250924_3,00047,4608x2592,test/Stromboli: largest mask,517659,6391,0.9769
+2,test,Stromboli,Stromboli_2025_A2C3_STR-20250924_3,00014,4608x2592,test/Stromboli: median mask,79485,985,0.9577
+2,train,Sabancaya,Sabancaya_S31,00017,1920x1080,train/Sabancaya: largest mask,384226,27329,0.9897
+2,train,Sabancaya,Sabancaya_S6,00009,1920x1080,train/Sabancaya: median mask,45021,3201,0.9734
+2,train,Sakurajima,Sakurajima_2023_SAK5,00011,1920x1080,train/Sakurajima: largest mask,719318,51127,0.9945
+2,train,Sakurajima,Sakurajima_2023_SAK4,00015,1920x1080,train/Sakurajima: median mask,158035,11243,0.9886
+3,train,Stromboli,Stromboli_2025_A2C3_STR-20250926_6b,00018,4608x2592,train/Stromboli: largest mask,2469808,30477,0.9922
+3,train,Stromboli,Stromboli_2025_Sniffer+UV camera_STR-20250923_3b,00014,4608x2592,train/Stromboli: median mask,57073,700,0.9517
+3,val,Sabancaya,Sabancaya_S11,00003,1920x1080,val/Sabancaya: largest mask,222079,15811,0.986
+3,val,Sabancaya,Sabancaya_S11,00002,1920x1080,val/Sabancaya: median mask,86328,6144,0.9823
+3,val,Sakurajima,Sakurajima_2023_SAK1,00012,1920x1080,val/Sakurajima: largest mask,522659,37180,0.9931
+3,val,Sakurajima,Sakurajima_2023_SAK3,00004,1920x1080,val/Sakurajima: median mask,324270,23056,0.9886
+4,val,Stromboli,Stromboli_2025_Sniffer+UV camera_STR-20250924_8,00023,4608x2592,val/Stromboli: largest mask,149277,1845,0.965
+4,val,Stromboli,Stromboli_2025_A2C3_STR-20250923_2,00015,4608x2592,val/Stromboli: median mask,45013,560,0.9414
+4,test,Eyjafjallajokull,Eyjafjallajokull_2010,00010,1440x810,source 1440x810: smallest non-empty mask,388957,49143,0.9933
+4,train,Sakurajima,Sakurajima_2019_Paper_Carolina_I,00000,1920x1080,source 1920x1080: smallest non-empty mask,649,43,0.7919
+4,train,Stromboli,Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,00001,4608x2592,source 4608x2592: smallest non-empty mask,99,1,0.4286
+4,test,Stromboli,Stromboli_2025_Sniffer only_STR-20250921_2,00001,4608x2592,test: smallest non-empty mask,1451,17,0.8117
+5,test,Stromboli,Stromboli_2025_A2C3_STR-20250924_3,00001,4608x2592,test: smallest non-empty mask,1559,21,0.8131
+5,train,Stromboli,Stromboli_2025_Sniffer+UV camera_STR-20250924_6b,00001,4608x2592,train: smallest non-empty mask,134,2,0.4874
+5,val,Stromboli,Stromboli_2025_A2C3_STR-20250923_2,00001,4608x2592,val: smallest non-empty mask,598,6,0.6499
+5,val,Stromboli,Stromboli_2025_Sniffer+UV camera_STR-20250924_8,00001,4608x2592,val: smallest non-empty mask,483,6,0.6765
+5,test,Sabancaya,Sabancaya_S1,00000,1920x1080,test: empty mask (raw empty),0,0,1.0
+5,train,Sabancaya,Sabancaya_S26,00000,1920x1080,train: empty mask (raw empty),0,0,1.0
+6,val,Sabancaya,Sabancaya_S11,00000,1920x1080,val: empty mask (raw empty),0,0,1.0
+6,train,Stromboli,Stromboli_2025_Sniffer+UV camera_STR-20250923_3b,00000,4608x2592,DOWNSAMPLING-INDUCED empty (55 raw px -> 0),55,0,0.0

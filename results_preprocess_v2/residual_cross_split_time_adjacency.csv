@@ -1,0 +1,4 @@
+gap_min,split_a,seq_a,split_b,seq_b
+34.6,train,Sabancaya_S35,test,Sabancaya_S39
+41.9,train,Sabancaya_S35,test,Sabancaya_S40
+42.8,test,Sabancaya_S41,val,Sabancaya_S48

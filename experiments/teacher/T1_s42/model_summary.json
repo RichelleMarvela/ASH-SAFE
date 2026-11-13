@@ -1,0 +1,15 @@
+{
+  "arch_id": "unet_resnet50",
+  "encoder_name": "resnet50",
+  "aux": "none",
+  "decoder": "standard",
+  "total_params": 68223969,
+  "trainable_params": 68223969,
+  "fp32_size_mb": 260.48,
+  "gflops_fwd_512": 93.181,
+  "gmacs_fwd_512": 46.59,
+  "flops_tool": "torch.utils.flop_counter.FlopCounterMode (2*MACs; conv/matmul only), CPU, 1x3x512x512",
+  "input_resolution": 512,
+  "arch_fingerprint": "d4894a269c97269b",
+  "pretrained_loaded": false
+}

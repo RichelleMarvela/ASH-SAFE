@@ -1,0 +1,148 @@
+{
+  "fp32": {
+    "file": "model_fp32_weights.pth",
+    "size_mb": 54.87575054168701
+  },
+  "fp16": {
+    "status": "ok",
+    "file": "model_fp16_weights.pth",
+    "size_mb": 27.48768901824951,
+    "compression_ratio": 1.9963755594460535,
+    "stored_float_dtypes": [
+      "torch.float16"
+    ],
+    "reloaded_matches": true,
+    "finite": true,
+    "max_abs_logit_diff": 0.39867067337036133,
+    "mean_abs_logit_diff": 0.005124419461935759,
+    "mask_agreement_vs_fp32": 0.9999384880065918,
+    "metrics": {
+      "n_frames": 118,
+      "n_nonempty": 112,
+      "n_empty": 6,
+      "dice": 0.7681229158437678,
+      "iou": 0.66489437153671,
+      "precision": 0.764615261592553,
+      "recall": 0.8364805795385369,
+      "f1": 0.7681229158437678,
+      "bf1": 0.726777657866478,
+      "n_fp_empty": 4,
+      "fp_rate_empty": 0.6666666666666666,
+      "mean_fp_area_empty": 0.000736236572265625
+    },
+    "metrics_fp32": {
+      "n_frames": 118,
+      "n_nonempty": 112,
+      "n_empty": 6,
+      "dice": 0.768308037837934,
+      "iou": 0.6650418995601025,
+      "precision": 0.7659180004785802,
+      "recall": 0.83507786498272,
+      "f1": 0.768308037837934,
+      "bf1": 0.7271419831418565,
+      "n_fp_empty": 4,
+      "fp_rate_empty": 0.6666666666666666,
+      "mean_fp_area_empty": 0.0007298787434895834
+    },
+    "latency": {
+      "device": "cuda",
+      "dtype": "float16",
+      "batch": 1,
+      "resolution": 512,
+      "warmup": 15,
+      "iterations": 100,
+      "mean_ms": 10.184521996416152,
+      "median_ms": 9.166850009933114,
+      "p95_ms": 15.302144945599139,
+      "p99_ms": 16.102552963420752,
+      "std_ms": 2.302594981461967,
+      "fps": 98.18821151860556,
+      "peak_gpu_mem_mb": 207.8017578125
+    },
+    "latency_fp32": {
+      "device": "cuda",
+      "dtype": "float32",
+      "batch": 1,
+      "resolution": 512,
+      "warmup": 15,
+      "iterations": 100,
+      "mean_ms": 10.530175007879734,
+      "median_ms": 9.976399946026504,
+      "p95_ms": 14.389869885053486,
+      "p99_ms": 16.821168125607073,
+      "std_ms": 1.999720311837005,
+      "fps": 94.96518331857729,
+      "peak_gpu_mem_mb": 225.08740234375
+    }
+  },
+  "fp32_cpu": {
+    "metrics": {
+      "n_frames": 118,
+      "n_nonempty": 112,
+      "n_empty": 6,
+      "dice": 0.7682541176369081,
+      "iou": 0.6650338516358586,
+      "precision": 0.765732919599811,
+      "recall": 0.8352060358572219,
+      "f1": 0.7682541176369081,
+      "bf1": 0.726853811714266,
+      "n_fp_empty": 4,
+      "fp_rate_empty": 0.6666666666666666,
+      "mean_fp_area_empty": 0.0007311503092447916
+    },
+    "latency": {
+      "device": "cpu",
+      "dtype": "float32",
+      "batch": 1,
+      "resolution": 512,
+      "warmup": 2,
+      "iterations": 10,
+      "mean_ms": 140.24712999816984,
+      "median_ms": 139.84865008387715,
+      "p95_ms": 144.51677500037476,
+      "p99_ms": 145.40471501415595,
+      "std_ms": 2.5048168053533675,
+      "fps": 7.130270687272171
+    }
+  },
+  "int8": {
+    "status": "ok",
+    "method": "FX post-training static quantisation",
+    "backend": "fbgemm",
+    "calibration": "32 TRAINING frames (evenly spaced), no validation/test data",
+    "file": "model_int8_weights.pth",
+    "size_mb": 14.157512664794922,
+    "compression_ratio": 3.8760869822949164,
+    "finite": true,
+    "max_abs_logit_diff": 14.252802848815918,
+    "mask_agreement_vs_fp32": 0.96044921875,
+    "metrics": {
+      "n_frames": 118,
+      "n_nonempty": 112,
+      "n_empty": 6,
+      "dice": 0.0668393663628584,
+      "iou": 0.04694826967324518,
+      "precision": 0.3983840573845165,
+      "recall": 0.047484478562166386,
+      "f1": 0.0668393663628584,
+      "bf1": 0.09205809616105398,
+      "n_fp_empty": 4,
+      "fp_rate_empty": 0.6666666666666666,
+      "mean_fp_area_empty": 5.7220458984375e-06
+    },
+    "latency": {
+      "device": "cpu",
+      "dtype": "float32",
+      "batch": 1,
+      "resolution": 512,
+      "warmup": 2,
+      "iterations": 10,
+      "mean_ms": 120.68067002110183,
+      "median_ms": 121.13170011434704,
+      "p95_ms": 122.25092495791614,
+      "p99_ms": 122.26226500235498,
+      "std_ms": 1.667125173509399,
+      "fps": 8.286331189784937
+    }
+  }
+}

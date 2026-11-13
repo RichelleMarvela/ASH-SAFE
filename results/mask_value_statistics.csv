@@ -1,0 +1,3 @@
+mask_type,n_files_checked,unique_values,n_unique_values,min,max,classification,unexpected
+gt_manual,759,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 16, 50, 51, 52, 53, 54, 55, 56] ... (+30 more)",50,0,255,grayscale_or_unexpected,True
+gt_GuidedSAM_Plume,759,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] ... (+63 more)",83,0,255,grayscale_or_unexpected,True

@@ -1,0 +1,15 @@
+{
+  "arch_id": "unet_mnv3_rgbcontrol",
+  "encoder_name": "mobilenet_v3_large",
+  "aux": "rgb",
+  "decoder": "standard",
+  "total_params": 14326529,
+  "trainable_params": 14326529,
+  "fp32_size_mb": 54.76,
+  "gflops_fwd_512": 22.247,
+  "gmacs_fwd_512": 11.123,
+  "flops_tool": "torch.utils.flop_counter.FlopCounterMode (2*MACs; conv/matmul only), CPU, 1x3x512x512",
+  "input_resolution": 512,
+  "arch_fingerprint": "41de020e05553650",
+  "pretrained_loaded": false
+}

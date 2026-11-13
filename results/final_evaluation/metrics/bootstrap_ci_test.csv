@@ -1,0 +1,13 @@
+model,metric,mean (seed-averaged frames),95 % CI (group bootstrap),groups resampled
+Teacher (T1),dice,0.7613,"[0.7072, 0.8793]",7
+Teacher (T1),bf1,0.7115,"[0.6453, 0.8156]",7
+Student baseline (E2),dice,0.743,"[0.6854, 0.8485]",7
+Student baseline (E2),bf1,0.6878,"[0.6298, 0.7715]",7
+Student + Standard KD (K1),dice,0.7277,"[0.6447, 0.8629]",7
+Student + Standard KD (K1),bf1,0.6653,"[0.5831, 0.7919]",7
+Student + Boundary-Aware KD (K2),dice,0.7362,"[0.6757, 0.8612]",7
+Student + Boundary-Aware KD (K2),bf1,0.6793,"[0.6183, 0.7733]",7
+Student + GT-boundary-only control (K3),dice,0.7412,"[0.6761, 0.8606]",7
+Student + GT-boundary-only control (K3),bf1,0.7104,"[0.6309, 0.8121]",7
+"Student + Std KD + GT boundary, no Teacher boundary (K3b)",dice,0.7559,"[0.6987, 0.8613]",7
+"Student + Std KD + GT boundary, no Teacher boundary (K3b)",bf1,0.7121,"[0.6376, 0.8151]",7

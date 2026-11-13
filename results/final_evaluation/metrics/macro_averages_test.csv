@@ -1,0 +1,7 @@
+model,pooled Dice,macro-volcano Dice,macro-group Dice,pooled BF1,macro-volcano BF1,macro-group BF1
+Teacher (T1),0.7613,0.8236,0.8186,0.7115,0.7366,0.7476
+Student baseline (E2),0.743,0.7926,0.7907,0.6878,0.7066,0.7178
+Student + Standard KD (K1),0.7277,0.7883,0.7765,0.6653,0.7045,0.7078
+Student + Boundary-Aware KD (K2),0.7362,0.7946,0.7848,0.6793,0.7003,0.7112
+Student + GT-boundary-only control (K3),0.7412,0.7898,0.7816,0.7104,0.7262,0.74
+"Student + Std KD + GT boundary, no Teacher boundary (K3b)",0.7559,0.7969,0.7959,0.7121,0.721,0.7388

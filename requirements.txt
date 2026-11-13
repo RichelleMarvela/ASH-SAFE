@@ -1,0 +1,21 @@
+# ASH-SAFE - Python dependencies for notebooks 03, 04 and 05.
+# Developed and tested with: Python 3.11, torch 2.5.1 (+cu121), torchvision 0.20.1, numpy 2.3.4, pandas 2.3.3, Pillow 11.3.0,
+# matplotlib 3.10.7, psutil 7.1.2, onnx 1.23.2, onnxruntime 1.31.1. Other versions are UNTESTED (a different Pillow version can
+# change resampled pixels slightly; a different torch version can change quantisation / ONNX behaviour).
+#
+# PyTorch: install the build that matches your hardware FIRST, from https://pytorch.org/get-started/locally/
+#   (a CUDA build is needed for GPU training and for FP16 benchmarking; the CPU build runs notebooks 03 and 05 only).
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+pandas>=2.0
+pillow>=10.0
+matplotlib>=3.7
+psutil>=5.9
+# notebook 05 (ONNX export and verification; INT8 and FP16 need nothing extra)
+onnx>=1.15
+onnxruntime>=1.16
+# running the notebooks
+jupyterlab>=4.0
+ipykernel>=6.0
+# OPTIONAL (not required, not exercised by the notebooks): TensorRT for NVIDIA/Jetson deployment - install the package for your platform.

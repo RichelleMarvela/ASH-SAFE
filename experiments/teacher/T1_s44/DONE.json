@@ -1,0 +1,62 @@
+{
+  "exp_id": "T1_s44",
+  "spec_id": "T1",
+  "group": "teacher",
+  "role": "teacher",
+  "arch_id": "unet_resnet50",
+  "arm": "K0",
+  "seed": 44,
+  "spec_hash": "042108b46ecb080b",
+  "status": "done",
+  "best_epoch": 16,
+  "epochs_run": 26,
+  "stopped_early": true,
+  "val": {
+    "n_frames": 116,
+    "n_nonempty": 110,
+    "n_empty": 6,
+    "dice": 0.728639783168381,
+    "iou": 0.6235198088328947,
+    "precision": 0.753916682082821,
+    "recall": 0.8042115666903555,
+    "f1": 0.728639783168381,
+    "bf1": 0.710383387316357,
+    "n_fp_empty": 3,
+    "fp_rate_empty": 0.5,
+    "mean_fp_area_empty": 0.007883707682291666
+  },
+  "macro_volcano": {
+    "dice": 0.7335015357539346,
+    "iou": 0.6320441275138599,
+    "precision": 0.8091014188991915,
+    "recall": 0.7756325555163742,
+    "f1": 0.7335015357539346,
+    "bf1": 0.6877250054604792
+  },
+  "macro_group": {
+    "dice": 0.7255211215438715,
+    "iou": 0.6214915485090183,
+    "precision": 0.7973659044171578,
+    "recall": 0.7656020132864032,
+    "f1": 0.7255211215438715,
+    "bf1": 0.697776212956656
+  },
+  "ckpt_rel": "experiments/teacher/T1_s44/best_checkpoint.pth",
+  "ckpt_sha": "cfbfb1d7310417cf",
+  "identity": {
+    "preproc_version": "v2",
+    "config_hash": "b0be3642c78e8d55",
+    "manifest_hash": "69205ccfb96a1485",
+    "split_fingerprint": "01685b1196a12f96"
+  },
+  "run_kind": "full",
+  "params": 68223969,
+  "gflops": 93.181,
+  "fp32_size_mb": 260.48,
+  "teacher": null,
+  "warnings": [],
+  "peak_gpu_mem_mb": 2477.7822265625,
+  "mean_epoch_seconds": 69.23846153846154,
+  "train_minutes": 10.44,
+  "finished_at": "2026-11-13 16:23:45.561994"
+}

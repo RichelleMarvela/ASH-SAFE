@@ -1,0 +1,48 @@
+sequence,n_frames,n_manual_masks,n_guidedsam_masks
+Eyjafjallajokull_2010,11,11,11
+Sabancaya_S1,4,4,4
+Sabancaya_S11,4,4,4
+Sabancaya_S26,4,4,4
+Sabancaya_S27,3,3,3
+Sabancaya_S28,4,4,4
+Sabancaya_S30,24,24,24
+Sabancaya_S31,18,18,18
+Sabancaya_S35,21,21,21
+Sabancaya_S39,4,4,4
+Sabancaya_S4,20,20,20
+Sabancaya_S40,4,4,4
+Sabancaya_S41,10,10,10
+Sabancaya_S48,17,17,17
+Sabancaya_S49,9,9,9
+Sabancaya_S5,22,22,22
+Sabancaya_S6,28,28,28
+Sabancaya_S9,15,15,15
+Sakurajima_2019_Analysis_Allan_P1,6,6,6
+Sakurajima_2019_Analysis_Allan_P10,10,10,10
+Sakurajima_2019_Analysis_Allan_P45,10,10,10
+Sakurajima_2019_Analysis_Allan_P47,10,10,10
+Sakurajima_2019_Paper_Carolina_I,13,13,13
+Sakurajima_2019_Paper_Carolina_I_bis,12,12,12
+Sakurajima_2023_SAK1,14,14,14
+Sakurajima_2023_SAK3,6,6,6
+Sakurajima_2023_SAK4,23,23,23
+Sakurajima_2023_SAK5,13,13,13
+Stromboli_2025_A2C3_STR-20250922_1,21,21,21
+Stromboli_2025_A2C3_STR-20250923_2,21,21,21
+Stromboli_2025_A2C3_STR-20250924_3,48,48,48
+Stromboli_2025_A2C3_STR-20250924_4a,24,24,24
+Stromboli_2025_A2C3_STR-20250924_4b,24,24,24
+Stromboli_2025_A2C3_STR-20250926_6a,13,13,13
+Stromboli_2025_A2C3_STR-20250926_6b,19,19,19
+Stromboli_2025_A2C3_STR-20250926_6c,14,14,14
+Stromboli_2025_Sniffer only_STR-20250921_2,21,21,21
+Stromboli_2025_Sniffer only_STR-20250926_10,13,13,13
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,24,24,24
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,24,24,24
+Stromboli_2025_Sniffer+UV camera_STR-20250923_2,24,24,24
+Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,19,19,19
+Stromboli_2025_Sniffer+UV camera_STR-20250923_3b,21,21,21
+Stromboli_2025_Sniffer+UV camera_STR-20250923_5,21,21,21
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6a,24,24,24
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6b,21,21,21
+Stromboli_2025_Sniffer+UV camera_STR-20250924_8,24,24,24

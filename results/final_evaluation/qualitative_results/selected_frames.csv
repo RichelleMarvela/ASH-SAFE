@@ -1,0 +1,7 @@
+category,sequence,frame_id,final_model_dice
+clear / large plume (GT area P90),Sakurajima_2019_Analysis_Allan_P1,00005,0.948447565237681
+median plume (GT area P50),Sabancaya_S41,00008,0.9449300964673361
+small plume (GT area P10),Stromboli_2025_Sniffer only_STR-20250921_2,00006,0.5912178556124369
+diffuse plume (proxy: weakest GT-boundary gradient),Sakurajima_2019_Analysis_Allan_P10,00008,0.472420413667957
+difficult (lowest Dice of the final model),Sakurajima_2019_Analysis_Allan_P10,00001,0.0
+empty GT / false positive (largest predicted area),Stromboli_2025_A2C3_STR-20250924_3,00000,

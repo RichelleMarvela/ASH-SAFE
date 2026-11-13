@@ -1,0 +1,40 @@
+split,session_group,sequence,frame_id,original_width,original_height,original_manual_foreground_pixels,processed_manual_foreground_pixels,raw_is_empty,is_empty,downsampling_induced_empty
+test,G02,Sabancaya_S1,00000,1920,1080,0,0,True,True,False
+test,G05,Sabancaya_S39,00000,1920,1080,0,0,True,True,False
+test,G05,Sabancaya_S40,00000,1920,1080,0,0,True,True,False
+test,G05,Sabancaya_S41,00000,1920,1080,0,0,True,True,False
+test,G18,Stromboli_2025_A2C3_STR-20250924_3,00000,4608,2592,0,0,True,True,False
+test,G21,Stromboli_2025_Sniffer only_STR-20250921_2,00000,4608,2592,0,0,True,True,False
+train,G04,Sabancaya_S26,00000,1920,1080,0,0,True,True,False
+train,G04,Sabancaya_S27,00000,1920,1080,0,0,True,True,False
+train,G04,Sabancaya_S28,00000,1920,1080,0,0,True,True,False
+train,G04,Sabancaya_S30,00000,1920,1080,0,0,True,True,False
+train,G04,Sabancaya_S31,00000,1920,1080,0,0,True,True,False
+train,G04,Sabancaya_S35,00000,1920,1080,0,0,True,True,False
+train,G06,Sabancaya_S4,00000,1920,1080,0,0,True,True,False
+train,G06,Sabancaya_S5,00000,1920,1080,0,0,True,True,False
+train,G06,Sabancaya_S6,00000,1920,1080,0,0,True,True,False
+train,G06,Sabancaya_S9,00000,1920,1080,0,0,True,True,False
+train,G15,Sakurajima_2023_SAK5,00000,1920,1080,0,0,True,True,False
+train,G16,Stromboli_2025_A2C3_STR-20250922_1,00000,4608,2592,0,0,True,True,False
+train,G19,Stromboli_2025_A2C3_STR-20250924_4a,00000,4608,2592,0,0,True,True,False
+train,G19,Stromboli_2025_A2C3_STR-20250924_4b,00000,4608,2592,0,0,True,True,False
+train,G20,Stromboli_2025_A2C3_STR-20250926_6a,00000,4608,2592,0,0,True,True,False
+train,G20,Stromboli_2025_A2C3_STR-20250926_6b,00000,4608,2592,0,0,True,True,False
+train,G20,Stromboli_2025_A2C3_STR-20250926_6b,00001,4608,2592,0,0,True,True,False
+train,G20,Stromboli_2025_A2C3_STR-20250926_6c,00000,4608,2592,0,0,True,True,False
+train,G20,Stromboli_2025_A2C3_STR-20250926_6c,00001,4608,2592,0,0,True,True,False
+train,G22,Stromboli_2025_Sniffer only_STR-20250926_10,00000,4608,2592,0,0,True,True,False
+train,G23,Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,00000,4608,2592,0,0,True,True,False
+train,G23,Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,00000,4608,2592,0,0,True,True,False
+train,G23,Stromboli_2025_Sniffer+UV camera_STR-20250923_2,00000,4608,2592,0,0,True,True,False
+train,G23,Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,00000,4608,2592,0,0,True,True,False
+train,G23,Stromboli_2025_Sniffer+UV camera_STR-20250923_3b,00000,4608,2592,55,0,False,True,True
+train,G25,Stromboli_2025_Sniffer+UV camera_STR-20250924_6a,00000,4608,2592,0,0,True,True,False
+train,G25,Stromboli_2025_Sniffer+UV camera_STR-20250924_6b,00000,4608,2592,0,0,True,True,False
+val,G03,Sabancaya_S11,00000,1920,1080,0,0,True,True,False
+val,G07,Sabancaya_S48,00000,1920,1080,0,0,True,True,False
+val,G07,Sabancaya_S49,00000,1920,1080,0,0,True,True,False
+val,G17,Stromboli_2025_A2C3_STR-20250923_2,00000,4608,2592,0,0,True,True,False
+val,G24,Stromboli_2025_Sniffer+UV camera_STR-20250923_5,00000,4608,2592,0,0,True,True,False
+val,G26,Stromboli_2025_Sniffer+UV camera_STR-20250924_8,00000,4608,2592,0,0,True,True,False

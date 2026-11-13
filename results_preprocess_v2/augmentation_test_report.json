@@ -1,0 +1,62 @@
+{
+  "root": "preprocessing_output",
+  "tests": {
+    "config_used_by_loader": {
+      "status": "PASS",
+      "detail": "loader.aug / base_seed / mean / std equal preproc_config_v2.json"
+    },
+    "param_ranges_and_probabilities": {
+      "status": "PASS",
+      "detail": "10000 draws: angle[-10.00,10.00] scale[0.950,1.050] bright[0.850,1.150] contrast[0.850,1.150] flip=0.501 photo=0.500"
+    },
+    "augmentation_differs_between_epochs": {
+      "status": "PASS",
+      "detail": "12 samples x 6 epochs: distinct param sets per sample min=6/6, distinct image tensors min=6/6"
+    },
+    "reproducible_with_same_seed": {
+      "status": "PASS",
+      "detail": "same (seed,epoch,idx) -> identical image+mask for 12 samples: True; different base seed changes 12/12 samples"
+    },
+    "val_no_augmentation_deterministic": {
+      "status": "PASS",
+      "detail": "augment=False; identical across epochs and equal to plain normalized PNG; augment=True raises ValueError: True"
+    },
+    "test_no_augmentation_deterministic": {
+      "status": "PASS",
+      "detail": "augment=False; identical across epochs and equal to plain normalized PNG; augment=True raises ValueError: True"
+    },
+    "train_eval_no_augmentation": {
+      "status": "PASS",
+      "detail": "train split with augment=False is deterministic (used for training-set metrics)"
+    },
+    "image_mask_identical_geometry": {
+      "status": "PASS",
+      "detail": "300 synthetic samples: min IoU(image>127, mask)=0.964; mask values subset of {0,1}: True; padding stays 0: True"
+    },
+    "photometric_keeps_padding_black": {
+      "status": "PASS",
+      "detail": "padding max=0, valid-region mean 115.0 (was 100)"
+    },
+    "persistent_workers_receive_epoch": {
+      "status": "PASS",
+      "detail": "persistent_workers=True, 2 workers, 3 epochs, 525 samples: every sample got 3 different parameter sets: True; parameters equal the (seed,epoch,idx) recomputation: True"
+    },
+    "sampler_shuffle_epoch_dependent_reproducible": {
+      "status": "PASS",
+      "detail": "shuffle order differs between epochs and is identical when the same epoch is replayed"
+    },
+    "reproducible_loader_across_runs": {
+      "status": "PASS",
+      "detail": "two independent loaders (2 persistent workers vs 0 workers) give identical first batches for the same epoch"
+    },
+    "eval_loaders_deterministic": {
+      "status": "PASS",
+      "detail": "val/test/train_eval loaders identical across loaders; only the training dataset has augmentation enabled"
+    },
+    "guidedsam_not_loaded_by_default": {
+      "status": "PASS",
+      "detail": "batch keys=['frame_id', 'image', 'index', 'is_empty', 'mask', 'sequence', 'session_group']; image (8, 3, 512, 512) mask (8, 1, 512, 512)"
+    }
+  },
+  "n_fail": 0
+}
