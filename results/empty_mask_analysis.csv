@@ -1,0 +1,77 @@
+sequence,frame_id,mask_type,image_filename,mask_filename,foreground_ratio
+Sabancaya_S1,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S1,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S11,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S11,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S26,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S26,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S27,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S27,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S28,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S28,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S30,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S30,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S31,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S31,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S35,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S35,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S39,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S39,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S4,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S4,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S40,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S40,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S41,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S41,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S48,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S48,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S49,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S49,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S5,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S5,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S6,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S6,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sabancaya_S9,00000,gt_manual,00000.png,00000.png,0.0
+Sabancaya_S9,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Sakurajima_2023_SAK5,00000,gt_manual,00000.png,00000.png,0.0
+Sakurajima_2023_SAK5,00000,gt_GuidedSAM_Plume,00000.png,00000.png,0.0
+Stromboli_2025_A2C3_STR-20250922_1,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250922_1,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250923_2,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250923_2,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250924_3,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250924_3,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250924_4a,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250924_4a,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250924_4b,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250924_4b,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6a,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6a,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6b,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6b,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6b,00001,gt_manual,00001.jpg,00001.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6b,00001,gt_GuidedSAM_Plume,00001.jpg,00001.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6c,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6c,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6c,00001,gt_manual,00001.jpg,00001.jpg,0.0
+Stromboli_2025_A2C3_STR-20250926_6c,00001,gt_GuidedSAM_Plume,00001.jpg,00001.jpg,0.0
+Stromboli_2025_Sniffer only_STR-20250921_2,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer only_STR-20250921_2,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer only_STR-20250926_10,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer only_STR-20250926_10,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_2,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_2,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_5,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250923_5,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6a,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6a,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6b,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6b,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250924_8,00000,gt_manual,00000.jpg,00000.jpg,0.0
+Stromboli_2025_Sniffer+UV camera_STR-20250924_8,00000,gt_GuidedSAM_Plume,00000.jpg,00000.jpg,0.0

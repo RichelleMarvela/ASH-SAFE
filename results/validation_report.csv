@@ -1,0 +1,11 @@
+Metric,Value
+Total complete image-mask triplets,759
+Incomplete/unmatched frames excluded,0
+gt_manual pixel value classification,binary_0_255_with_negligible_antialiasing
+gt_GuidedSAM_Plume pixel value classification,binary_0_255_with_negligible_antialiasing
+Empty gt_manual masks,38
+Empty gt_GuidedSAM_Plume masks,38
+"Mean foreground ratio (gt_manual, threshold>0)",0.040503
+"Median foreground ratio (gt_manual, threshold>0)",0.010026
+Mean Manual-vs-GuidedSAM IoU (threshold>0),0.8344
+Mean Manual-vs-GuidedSAM Dice (threshold>0),0.9038

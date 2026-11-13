@@ -1,0 +1,52 @@
+{
+  "onnx": {
+    "status": "exported",
+    "file": "results/final_evaluation/compression_extra/K3b_E2/deployment/ashsafe_final_fp32.onnx",
+    "size_mb": 54.62287902832031,
+    "opset": 17,
+    "input": "image [batch,3,512,512] float32 (ImageNet-normalised RGB)",
+    "output": "logits [batch,1,512,512] float32 (apply sigmoid, threshold 0.5)",
+    "onnx_checker": "passed",
+    "ort_providers_available": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "ort_inputs": [
+      [
+        "image",
+        [
+          "batch",
+          3,
+          512,
+          512
+        ],
+        "tensor(float)"
+      ]
+    ],
+    "ort_outputs": [
+      [
+        "logits",
+        [
+          "batch",
+          "Resizelogits_dim_1",
+          "Resizelogits_dim_2",
+          "Resizelogits_dim_3"
+        ],
+        "tensor(float)"
+      ]
+    ],
+    "max_abs_logit_diff_vs_pytorch": 0.00012552738189697266,
+    "mask_agreement_vs_pytorch": 1.0,
+    "consistent": true
+  },
+  "tensorrt": {
+    "status": "NOT AVAILABLE",
+    "note": "TensorRT is NVIDIA-specific (e.g. Jetson). It is not installed here, so NO TensorRT result is claimed. To try it: install TensorRT for your platform, then build an engine from the exported ONNX file (e.g. `trtexec --onnx=ashsafe_final_fp32.onnx --fp16`)."
+  },
+  "packages": {
+    "onnx": true,
+    "onnxruntime": true,
+    "tensorrt": false
+  },
+  "trtexec_on_path": null
+}

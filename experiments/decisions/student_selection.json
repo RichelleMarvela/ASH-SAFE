@@ -1,0 +1,38 @@
+{
+  "selected": "E2",
+  "arch_id": "unet_mnv3",
+  "table": [
+    {
+      "candidate": "E2",
+      "eligible": true,
+      "reason": "",
+      "val_bf1": 0.6700055518723799,
+      "val_dice": 0.6901042018875931,
+      "params": 14323729,
+      "gflops": 22.099,
+      "n_seeds": 3
+    },
+    {
+      "candidate": "E3",
+      "eligible": true,
+      "reason": "",
+      "val_bf1": 0.6570270190974979,
+      "val_dice": 0.689631853529224,
+      "params": 12649937,
+      "gflops": 9.94,
+      "n_seeds": 3
+    },
+    {
+      "candidate": "E4",
+      "eligible": true,
+      "reason": "",
+      "val_bf1": 0.6454525199351888,
+      "val_dice": 0.6790727953116099,
+      "params": 14326529,
+      "gflops": 22.299,
+      "n_seeds": 3
+    }
+  ],
+  "rule": "eligible if params and FLOPs <= 1.25 x E2; maximise validation BF1 (tie 0.005: Dice, then FLOPs); handcrafted candidates must also not be worse than E4c in BF1",
+  "run_kind": "full"
+}

@@ -1,0 +1,4 @@
+setting,n_groups,n_multi_sequence_groups,largest_group_sequences,largest_group_frames
+loose (exif15/mtime10/strict8),35,10,3,50
+moderate (exif30/mtime15/strict10),30,10,5,112
+FINAL leakage-averse (exif45/mtime30/strict12),26,9,6,112

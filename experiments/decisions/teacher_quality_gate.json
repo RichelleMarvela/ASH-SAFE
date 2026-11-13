@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "delta_val_dice": 0.03438237356586438,
+  "delta_val_bf1": 0.016015546893080046,
+  "criterion": {
+    "min_delta_dice": 0.02,
+    "min_delta_bf1": 0.01
+  },
+  "run_kind": "full",
+  "implication": "KD results may be interpreted as distillation evidence"
+}

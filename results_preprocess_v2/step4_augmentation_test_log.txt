@@ -1,0 +1,16 @@
+[PASS] config_used_by_loader: loader.aug / base_seed / mean / std equal preproc_config_v2.json
+[PASS] param_ranges_and_probabilities: 10000 draws: angle[-10.00,10.00] scale[0.950,1.050] bright[0.850,1.150] contrast[0.850,1.150] flip=0.501 photo=0.500
+[PASS] augmentation_differs_between_epochs: 12 samples x 6 epochs: distinct param sets per sample min=6/6, distinct image tensors min=6/6
+[PASS] reproducible_with_same_seed: same (seed,epoch,idx) -> identical image+mask for 12 samples: True; different base seed changes 12/12 samples
+[PASS] val_no_augmentation_deterministic: augment=False; identical across epochs and equal to plain normalized PNG; augment=True raises ValueError: True
+[PASS] test_no_augmentation_deterministic: augment=False; identical across epochs and equal to plain normalized PNG; augment=True raises ValueError: True
+[PASS] train_eval_no_augmentation: train split with augment=False is deterministic (used for training-set metrics)
+[PASS] image_mask_identical_geometry: 300 synthetic samples: min IoU(image>127, mask)=0.964; mask values subset of {0,1}: True; padding stays 0: True
+[PASS] photometric_keeps_padding_black: padding max=0, valid-region mean 115.0 (was 100)
+[PASS] persistent_workers_receive_epoch: persistent_workers=True, 2 workers, 3 epochs, 525 samples: every sample got 3 different parameter sets: True; parameters equal the (seed,epoch,idx) recomputation: True
+[PASS] sampler_shuffle_epoch_dependent_reproducible: shuffle order differs between epochs and is identical when the same epoch is replayed
+[PASS] reproducible_loader_across_runs: two independent loaders (2 persistent workers vs 0 workers) give identical first batches for the same epoch
+[PASS] eval_loaders_deterministic: val/test/train_eval loaders identical across loaders; only the training dataset has augmentation enabled
+[PASS] guidedsam_not_loaded_by_default: batch keys=['frame_id', 'image', 'index', 'is_empty', 'mask', 'sequence', 'session_group']; image (8, 3, 512, 512) mask (8, 1, 512, 512)
+
+report -> D:\SEM 7\COMVIS\PROJECT\GuidedSAM-Plume_Dataset\results_preprocess_v2\augmentation_test_report.json   FAIL count: 0

@@ -1,0 +1,217 @@
+{
+  "version": "v2",
+  "unit": "session_group",
+  "seed": 42,
+  "target_fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "splits": {
+    "train": [
+      "Sabancaya_S26",
+      "Sabancaya_S27",
+      "Sabancaya_S28",
+      "Sabancaya_S30",
+      "Sabancaya_S31",
+      "Sabancaya_S35",
+      "Sabancaya_S4",
+      "Sabancaya_S5",
+      "Sabancaya_S6",
+      "Sabancaya_S9",
+      "Sakurajima_2019_Analysis_Allan_P45",
+      "Sakurajima_2019_Analysis_Allan_P47",
+      "Sakurajima_2019_Paper_Carolina_I",
+      "Sakurajima_2019_Paper_Carolina_I_bis",
+      "Sakurajima_2023_SAK4",
+      "Sakurajima_2023_SAK5",
+      "Stromboli_2025_A2C3_STR-20250922_1",
+      "Stromboli_2025_A2C3_STR-20250924_4a",
+      "Stromboli_2025_A2C3_STR-20250924_4b",
+      "Stromboli_2025_A2C3_STR-20250926_6a",
+      "Stromboli_2025_A2C3_STR-20250926_6b",
+      "Stromboli_2025_A2C3_STR-20250926_6c",
+      "Stromboli_2025_Sniffer only_STR-20250926_10",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_1a",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_1b",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_2",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_3a",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_3b",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250924_6a",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250924_6b"
+    ],
+    "val": [
+      "Sabancaya_S11",
+      "Sabancaya_S48",
+      "Sabancaya_S49",
+      "Sakurajima_2023_SAK1",
+      "Sakurajima_2023_SAK3",
+      "Stromboli_2025_A2C3_STR-20250923_2",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_5",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250924_8"
+    ],
+    "test": [
+      "Eyjafjallajokull_2010",
+      "Sabancaya_S1",
+      "Sabancaya_S39",
+      "Sabancaya_S40",
+      "Sabancaya_S41",
+      "Sakurajima_2019_Analysis_Allan_P1",
+      "Sakurajima_2019_Analysis_Allan_P10",
+      "Stromboli_2025_A2C3_STR-20250924_3",
+      "Stromboli_2025_Sniffer only_STR-20250921_2"
+    ]
+  },
+  "session_groups": {
+    "G01": [
+      "Eyjafjallajokull_2010"
+    ],
+    "G02": [
+      "Sabancaya_S1"
+    ],
+    "G03": [
+      "Sabancaya_S11"
+    ],
+    "G04": [
+      "Sabancaya_S26",
+      "Sabancaya_S27",
+      "Sabancaya_S28",
+      "Sabancaya_S30",
+      "Sabancaya_S31",
+      "Sabancaya_S35"
+    ],
+    "G05": [
+      "Sabancaya_S39",
+      "Sabancaya_S40",
+      "Sabancaya_S41"
+    ],
+    "G06": [
+      "Sabancaya_S4",
+      "Sabancaya_S5",
+      "Sabancaya_S6",
+      "Sabancaya_S9"
+    ],
+    "G07": [
+      "Sabancaya_S48",
+      "Sabancaya_S49"
+    ],
+    "G08": [
+      "Sakurajima_2019_Analysis_Allan_P1"
+    ],
+    "G09": [
+      "Sakurajima_2019_Analysis_Allan_P10"
+    ],
+    "G10": [
+      "Sakurajima_2019_Analysis_Allan_P45",
+      "Sakurajima_2019_Paper_Carolina_I",
+      "Sakurajima_2019_Paper_Carolina_I_bis"
+    ],
+    "G11": [
+      "Sakurajima_2019_Analysis_Allan_P47"
+    ],
+    "G12": [
+      "Sakurajima_2023_SAK1"
+    ],
+    "G13": [
+      "Sakurajima_2023_SAK3"
+    ],
+    "G14": [
+      "Sakurajima_2023_SAK4"
+    ],
+    "G15": [
+      "Sakurajima_2023_SAK5"
+    ],
+    "G16": [
+      "Stromboli_2025_A2C3_STR-20250922_1"
+    ],
+    "G17": [
+      "Stromboli_2025_A2C3_STR-20250923_2"
+    ],
+    "G18": [
+      "Stromboli_2025_A2C3_STR-20250924_3"
+    ],
+    "G19": [
+      "Stromboli_2025_A2C3_STR-20250924_4a",
+      "Stromboli_2025_A2C3_STR-20250924_4b"
+    ],
+    "G20": [
+      "Stromboli_2025_A2C3_STR-20250926_6a",
+      "Stromboli_2025_A2C3_STR-20250926_6b",
+      "Stromboli_2025_A2C3_STR-20250926_6c"
+    ],
+    "G21": [
+      "Stromboli_2025_Sniffer only_STR-20250921_2"
+    ],
+    "G22": [
+      "Stromboli_2025_Sniffer only_STR-20250926_10"
+    ],
+    "G23": [
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_1a",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_1b",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_2",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_3a",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_3b"
+    ],
+    "G24": [
+      "Stromboli_2025_Sniffer+UV camera_STR-20250923_5"
+    ],
+    "G25": [
+      "Stromboli_2025_Sniffer+UV camera_STR-20250924_6a",
+      "Stromboli_2025_Sniffer+UV camera_STR-20250924_6b"
+    ],
+    "G26": [
+      "Stromboli_2025_Sniffer+UV camera_STR-20250924_8"
+    ]
+  },
+  "group_split": {
+    "G01": "test",
+    "G02": "test",
+    "G03": "val",
+    "G04": "train",
+    "G05": "test",
+    "G06": "train",
+    "G07": "val",
+    "G08": "test",
+    "G09": "test",
+    "G10": "train",
+    "G11": "train",
+    "G12": "val",
+    "G13": "val",
+    "G14": "train",
+    "G15": "train",
+    "G16": "train",
+    "G17": "val",
+    "G18": "test",
+    "G19": "train",
+    "G20": "train",
+    "G21": "test",
+    "G22": "train",
+    "G23": "train",
+    "G24": "val",
+    "G25": "train",
+    "G26": "val"
+  },
+  "counts": {
+    "train": {
+      "sequences": 30,
+      "groups": 12,
+      "frames": 525
+    },
+    "val": {
+      "sequences": 8,
+      "groups": 7,
+      "frames": 116
+    },
+    "test": {
+      "sequences": 9,
+      "groups": 7,
+      "frames": 118
+    }
+  },
+  "unresolved_assumptions": [
+    "Sabancaya has no EXIF; its file mtimes are only PLAUSIBLE capture times (no contradicting year, but unverifiable), so sequences within 30 min are linked on time alone (PROBABLE). Sabancaya also contains several camera viewpoints that the metadata does not name; viewpoint is therefore ignored for the time rule (over-merging only).",
+    "File times of sequences classed mtime_invalid (Sakurajima 2019/2023, Eyjafjallajokull, A2C3 6a-6c, Sniffer-only 10) are ignored; their grouping rests on name siblings, strict visual closeness and near-duplicate scenes only, so unseen same-session relations may remain.",
+    "Cross-session similarity of fixed cameras (same crater, different day) cannot be removed: every site except Eyjafjallajokull appears in train.",
+    "The visual descriptor is a coarse median-thumbnail distance; residual near-duplicates across splits are listed by 03_validate.py."
+  ]
+}

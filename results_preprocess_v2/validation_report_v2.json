@@ -1,0 +1,193 @@
+{
+  "preproc_version": "v2",
+  "root": "D:\\SEM 7\\COMVIS\\PROJECT\\GuidedSAM-Plume_Dataset\\preprocessing_output",
+  "overall_status": "PASS_WITH_WARNINGS",
+  "counts": {
+    "PASS": 27,
+    "WARNING": 3,
+    "FAIL": 0,
+    "NOT VERIFIED": 0
+  },
+  "checks": [
+    {
+      "check": "dataset manifest consistency",
+      "expected": "PASS",
+      "status": "PASS",
+      "detail": "RAW triplets=759 manifest=759 split metadata=759 expected=759; keys identical=True"
+    },
+    {
+      "check": "missing image-mask pairs",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "0 missing/extra files (images, masks, guidedsam_masks per split vs metadata)"
+    },
+    {
+      "check": "corrupt images",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "corrupt masks",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "dimension mismatch / resolution 512x512",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "0 frames with image/mask/guidedsam shape != (512,512)"
+    },
+    {
+      "check": "image format RGB uint8",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "0 frames not RGB uint8"
+    },
+    {
+      "check": "mask values only 0 and 255",
+      "expected": "{0,255}",
+      "status": "PASS",
+      "detail": "0 frames with other values/mode; unique values seen=[0, 255]"
+    },
+    {
+      "check": "foreground in padding",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "manual=0 guidedsam=0 foreground px in padding; non-black padding image px=0"
+    },
+    {
+      "check": "duplicate images (pixel md5)",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "0 duplicate pairs "
+    },
+    {
+      "check": "image/mask equal independent re-derivation from RAW",
+      "expected": "759/759",
+      "status": "PASS",
+      "detail": "759/759 images and 759/759 masks identical to a from-scratch letterbox (bilinear / nearest, pad 0, mask>127 before resize)"
+    },
+    {
+      "check": "pixel regression vs v1 (image/mask algorithm unchanged)",
+      "expected": "759/759",
+      "status": "PASS",
+      "detail": "759/759 images and 759/759 masks pixel-identical to the v1 archive (only the split directory changed)"
+    },
+    {
+      "check": "mask fidelity after letterbox (back-projection IoU vs raw GT)",
+      "expected": "documented",
+      "status": "WARNING",
+      "detail": "721 non-empty frames: median IoU=0.966, p5=0.884; 12 frames < 0.8 and 3 < 0.5 - all of them are tiny plumes (processed fg px: max 62, i.e. < 63 px at 512x512): resolution limit of nearest-neighbour downsampling, not a misalignment"
+    },
+    {
+      "check": "empty-mask definition consistent",
+      "expected": "PASS",
+      "status": "PASS",
+      "detail": "is_empty in metadata == (preprocessed foreground pixels == 0) for all frames: True; raw-empty=38, processed-empty=39"
+    },
+    {
+      "check": "empty masks after preprocessing (policy)",
+      "expected": "0 or documented",
+      "status": "WARNING",
+      "detail": "1 non-empty ground truth became empty after downsampling (documented exception, ground truth NOT modified): Stromboli_2025_Sniffer+UV camera_STR-20250923_3b/00000 (55 raw px)"
+    },
+    {
+      "check": "sequence overlap across splits",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "{'train&val': 0, 'train&test': 0, 'val&test': 0}"
+    },
+    {
+      "check": "sequence group overlap across splits",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "{'train&val': 0, 'train&test': 0, 'val&test': 0}"
+    },
+    {
+      "check": "frame overlap across splits",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "{'train&val': 0, 'train&test': 0, 'val&test': 0}"
+    },
+    {
+      "check": "split == config / counts",
+      "expected": "equal to preproc_config_v2.json",
+      "status": "PASS",
+      "detail": "{'train': '30 seq / 12 groups / 525 frames', 'val': '8 seq / 7 groups / 116 frames', 'test': '9 seq / 7 groups / 118 frames'}"
+    },
+    {
+      "check": "every session group lies in exactly one split",
+      "expected": "1",
+      "status": "PASS",
+      "detail": "max splits per group=1; groups=26; sequences=47"
+    },
+    {
+      "check": "split artifacts match config hashes",
+      "expected": "0 mismatching",
+      "status": "PASS",
+      "detail": "9 artifacts checked; mismatching: []"
+    },
+    {
+      "check": "residual near-duplicate scenes across splits (visual)",
+      "expected": "0 pairs <= strict threshold",
+      "status": "PASS",
+      "detail": "0 same-volcano cross-split sequence pairs with visual distance <= 15 (0 with <= 12); closest: []. Same camera, same crater on different days cannot be removed (see splits_v2.json unresolved_assumptions)"
+    },
+    {
+      "check": "cross-split temporal adjacency (EXIF-verified times)",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "0 same-camera cross-split pairs within 45 min by EXIF []"
+    },
+    {
+      "check": "cross-split temporal adjacency (plausible but unverified file times)",
+      "expected": "0 or documented",
+      "status": "WARNING",
+      "detail": "3 same-camera cross-split pairs with file-time gap in (linking limit, 45] min (Sabancaya mtime, not a verified capture time; linking limit is 30 min): [(34.6, 'train', 'Sabancaya_S35', 'test', 'Sabancaya_S39'), (41.9, 'train', 'Sabancaya_S35', 'test', 'Sabancaya_S40'), (42.8, 'test', 'Sabancaya_S41', 'val', 'Sabancaya_S48')]. 15 sequences have invalid file times and cannot be checked this way"
+    },
+    {
+      "check": "normalization == pretrained ImageNet weights",
+      "expected": "PASS",
+      "status": "PASS",
+      "detail": "config mean/std=[0.485, 0.456, 0.406]/[0.229, 0.224, 0.225]; torchvision 0.20.1+cu121 ResNet50_Weights.IMAGENET1K_V2 and MobileNet_V3_Large_Weights.IMAGENET1K_V2 transforms identical: True"
+    },
+    {
+      "check": "normalization not baked into files",
+      "expected": "PASS",
+      "status": "PASS",
+      "detail": "PNG files are RGB uint8; normalization applied only in the loader"
+    },
+    {
+      "check": "validation augmentation disabled",
+      "expected": "PASS",
+      "status": "PASS",
+      "detail": "augment=False; identical across epochs and equal to plain normalized PNG; augment=True raises ValueError: True"
+    },
+    {
+      "check": "test augmentation disabled",
+      "expected": "PASS",
+      "status": "PASS",
+      "detail": "augment=False; identical across epochs and equal to plain normalized PNG; augment=True raises ValueError: True"
+    },
+    {
+      "check": "augmentation varies per epoch / reproducible / workers",
+      "expected": "0 failures",
+      "status": "PASS",
+      "detail": "14 augmentation tests, 0 failures (report root: preprocessing_output)"
+    },
+    {
+      "check": "augmentation leakage",
+      "expected": "0",
+      "status": "PASS",
+      "detail": "augmentation only configured for train, nothing augmented saved to disk (no extra files in any split directory)"
+    },
+    {
+      "check": "configuration consistency",
+      "expected": "PASS",
+      "status": "PASS",
+      "detail": "snapshot in metadata/ equals preproc_config_v2.json: True"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+=== T1_s43 | arch=unet_resnet50 arm=K0 seed=43 | epochs<= 50 bs=4 AMP=True | started 2026-11-13 14:26:45
+   [T1_s43] ep 1/50 loss 0.8093 vloss 0.7573 | val Dice 0.4195 IoU 0.3122 BF1 0.1107 FP-rate(empty) 1.00 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.53/2.0 bad(loss/grad) 0/0 | peak 2290MB | 83.9s  *best*
+   [T1_s43] ep 2/50 loss 0.7373 vloss 0.7375 | val Dice 0.5508 IoU 0.4550 BF1 0.4289 FP-rate(empty) 0.67 emptyPred(nonempty) 0.04 | lr 1.0e-04 gradN mean/max 0.34/0.8 bad(loss/grad) 0/0 | peak 2289MB | 84.7s  *best*
+   [T1_s43] ep 3/50 loss 0.7195 vloss 0.7214 | val Dice 0.7053 IoU 0.6006 BF1 0.6488 FP-rate(empty) 0.50 emptyPred(nonempty) 0.06 | lr 1.0e-04 gradN mean/max 0.34/1.0 bad(loss/grad) 0/0 | peak 2289MB | 86.2s  *best*
+   [T1_s43] ep 4/50 loss 0.7060 vloss 0.7158 | val Dice 0.6710 IoU 0.5634 BF1 0.6163 FP-rate(empty) 0.50 emptyPred(nonempty) 0.05 | lr 1.0e-04 gradN mean/max 0.36/2.1 bad(loss/grad) 0/0 | peak 2289MB | 84.6s
+   [T1_s43] ep 5/50 loss 0.6937 vloss 0.7086 | val Dice 0.6003 IoU 0.5020 BF1 0.5313 FP-rate(empty) 0.50 emptyPred(nonempty) 0.02 | lr 1.0e-04 gradN mean/max 0.33/0.6 bad(loss/grad) 0/0 | peak 2289MB | 84.1s
+   [T1_s43] ep 6/50 loss 0.6822 vloss 0.6980 | val Dice 0.6059 IoU 0.4811 BF1 0.5221 FP-rate(empty) 0.83 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.40/10.7 bad(loss/grad) 0/0 | peak 2289MB | 84.4s
+   [T1_s43] ep 7/50 loss 0.6687 vloss 0.6879 | val Dice 0.6923 IoU 0.5809 BF1 0.6550 FP-rate(empty) 0.67 emptyPred(nonempty) 0.01 | lr 1.0e-04 gradN mean/max 0.32/0.6 bad(loss/grad) 0/0 | peak 2289MB | 77.6s
+   [T1_s43] ep 8/50 loss 0.6583 vloss 0.6802 | val Dice 0.4875 IoU 0.3820 BF1 0.3537 FP-rate(empty) 0.83 emptyPred(nonempty) 0.00 | lr 5.0e-05 gradN mean/max 0.32/0.9 bad(loss/grad) 0/0 | peak 2289MB | 86.9s
+   [T1_s43] ep 9/50 loss 0.6495 vloss 0.6732 | val Dice 0.6801 IoU 0.5805 BF1 0.6658 FP-rate(empty) 0.67 emptyPred(nonempty) 0.04 | lr 5.0e-05 gradN mean/max 0.32/0.9 bad(loss/grad) 0/0 | peak 2289MB | 84.5s
+   [T1_s43] ep 10/50 loss 0.6448 vloss 0.6622 | val Dice 0.6961 IoU 0.5882 BF1 0.6533 FP-rate(empty) 0.67 emptyPred(nonempty) 0.01 | lr 5.0e-05 gradN mean/max 0.31/0.8 bad(loss/grad) 0/0 | peak 2289MB | 82.4s
+   [T1_s43] ep 11/50 loss 0.6385 vloss 0.6539 | val Dice 0.6701 IoU 0.5702 BF1 0.6470 FP-rate(empty) 0.50 emptyPred(nonempty) 0.06 | lr 5.0e-05 gradN mean/max 0.30/0.5 bad(loss/grad) 0/0 | peak 2289MB | 85.1s
+   [T1_s43] ep 12/50 loss 0.6318 vloss 0.6567 | val Dice 0.6809 IoU 0.5755 BF1 0.6599 FP-rate(empty) 0.50 emptyPred(nonempty) 0.03 | lr 5.0e-05 gradN mean/max 0.30/0.6 bad(loss/grad) 0/0 | peak 2289MB | 84.6s
+   [T1_s43] ep 13/50 loss 0.6257 vloss 0.6520 | val Dice 0.6852 IoU 0.5914 BF1 0.6849 FP-rate(empty) 0.33 emptyPred(nonempty) 0.06 | lr 2.5e-05 gradN mean/max 0.30/0.8 bad(loss/grad) 0/0 | peak 2289MB | 86.1s
+   [INFO] early stopping after epoch 13 (no improvement for 10 epochs)

@@ -1,0 +1,20 @@
+=== K2_E2_s43 | arch=unet_mnv3 arm=K2 seed=43 | epochs<= 50 bs=4 AMP=True | started 2026-11-13 18:07:26
+   [K2_E2_s43] ep 1/50 loss 6.4488 vloss 0.7673 | val Dice 0.0964 IoU 0.0541 BF1 0.0486 FP-rate(empty) 1.00 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.78/0.9 bad(loss/grad) 0/0 | peak 1711MB | 52.9s  *best*
+   [K2_E2_s43] ep 2/50 loss 6.3153 vloss 0.7327 | val Dice 0.2590 IoU 0.1712 BF1 0.0786 FP-rate(empty) 1.00 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.75/0.9 bad(loss/grad) 0/0 | peak 1713MB | 48.2s  *best*
+   [K2_E2_s43] ep 3/50 loss 6.2500 vloss 0.7081 | val Dice 0.3766 IoU 0.2662 BF1 0.1222 FP-rate(empty) 1.00 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.89/1.4 bad(loss/grad) 0/0 | peak 1713MB | 48.1s  *best*
+   [K2_E2_s43] ep 4/50 loss 6.1918 vloss 0.6861 | val Dice 0.4872 IoU 0.3726 BF1 0.2317 FP-rate(empty) 1.00 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.92/1.7 bad(loss/grad) 0/0 | peak 1713MB | 51.7s  *best*
+   [K2_E2_s43] ep 5/50 loss 6.1404 vloss 0.6645 | val Dice 0.6224 IoU 0.5035 BF1 0.4210 FP-rate(empty) 1.00 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.74/1.2 bad(loss/grad) 0/0 | peak 1713MB | 50.0s  *best*
+   [K2_E2_s43] ep 6/50 loss 6.0972 vloss 0.6482 | val Dice 0.5631 IoU 0.4572 BF1 0.4611 FP-rate(empty) 1.00 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.70/1.4 bad(loss/grad) 0/0 | peak 1597MB | 50.0s
+   [K2_E2_s43] ep 7/50 loss 6.0571 vloss 0.6281 | val Dice 0.6426 IoU 0.5254 BF1 0.5815 FP-rate(empty) 1.00 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.66/1.8 bad(loss/grad) 0/0 | peak 1597MB | 45.2s  *best*
+   [K2_E2_s43] ep 8/50 loss 6.0236 vloss 0.5994 | val Dice 0.7103 IoU 0.5995 BF1 0.6602 FP-rate(empty) 0.83 emptyPred(nonempty) 0.01 | lr 1.0e-04 gradN mean/max 0.63/1.5 bad(loss/grad) 0/0 | peak 1597MB | 44.7s  *best*
+   [K2_E2_s43] ep 9/50 loss 5.9890 vloss 0.5898 | val Dice 0.7102 IoU 0.6019 BF1 0.6833 FP-rate(empty) 0.83 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.57/1.0 bad(loss/grad) 0/0 | peak 1597MB | 47.7s
+   [K2_E2_s43] ep 10/50 loss 5.9660 vloss 0.5825 | val Dice 0.5783 IoU 0.4833 BF1 0.5242 FP-rate(empty) 0.83 emptyPred(nonempty) 0.00 | lr 1.0e-04 gradN mean/max 0.61/4.8 bad(loss/grad) 0/0 | peak 1597MB | 42.8s
+   [K2_E2_s43] ep 11/50 loss 5.9429 vloss 0.5711 | val Dice 0.6833 IoU 0.5747 BF1 0.6720 FP-rate(empty) 0.50 emptyPred(nonempty) 0.02 | lr 1.0e-04 gradN mean/max 0.51/1.1 bad(loss/grad) 0/0 | peak 1597MB | 44.7s
+   [K2_E2_s43] ep 12/50 loss 5.9166 vloss 0.5492 | val Dice 0.6957 IoU 0.5907 BF1 0.6753 FP-rate(empty) 0.17 emptyPred(nonempty) 0.04 | lr 1.0e-04 gradN mean/max 0.47/1.4 bad(loss/grad) 0/0 | peak 1597MB | 49.1s
+   [K2_E2_s43] ep 13/50 loss 5.8952 vloss 0.5481 | val Dice 0.6771 IoU 0.5808 BF1 0.6907 FP-rate(empty) 0.33 emptyPred(nonempty) 0.05 | lr 5.0e-05 gradN mean/max 0.43/1.2 bad(loss/grad) 0/0 | peak 1597MB | 48.5s
+   [K2_E2_s43] ep 14/50 loss 5.8838 vloss 0.5438 | val Dice 0.6902 IoU 0.5827 BF1 0.6979 FP-rate(empty) 0.33 emptyPred(nonempty) 0.01 | lr 5.0e-05 gradN mean/max 0.39/0.6 bad(loss/grad) 0/0 | peak 1597MB | 44.7s
+   [K2_E2_s43] ep 15/50 loss 5.8778 vloss 0.5334 | val Dice 0.6997 IoU 0.5878 BF1 0.6904 FP-rate(empty) 0.67 emptyPred(nonempty) 0.01 | lr 5.0e-05 gradN mean/max 0.37/0.6 bad(loss/grad) 0/0 | peak 1597MB | 53.3s
+   [K2_E2_s43] ep 16/50 loss 5.8707 vloss 0.5311 | val Dice 0.6882 IoU 0.5752 BF1 0.6760 FP-rate(empty) 0.67 emptyPred(nonempty) 0.01 | lr 5.0e-05 gradN mean/max 0.35/0.6 bad(loss/grad) 0/0 | peak 1597MB | 41.6s
+   [K2_E2_s43] ep 17/50 loss 5.8608 vloss 0.5309 | val Dice 0.6759 IoU 0.5634 BF1 0.6546 FP-rate(empty) 0.67 emptyPred(nonempty) 0.01 | lr 5.0e-05 gradN mean/max 0.34/0.6 bad(loss/grad) 0/0 | peak 1597MB | 40.3s
+   [K2_E2_s43] ep 18/50 loss 5.8565 vloss 0.5231 | val Dice 0.6984 IoU 0.5899 BF1 0.6985 FP-rate(empty) 0.67 emptyPred(nonempty) 0.01 | lr 2.5e-05 gradN mean/max 0.32/0.5 bad(loss/grad) 0/0 | peak 1597MB | 42.9s
+   [INFO] early stopping after epoch 18 (no improvement for 10 epochs)

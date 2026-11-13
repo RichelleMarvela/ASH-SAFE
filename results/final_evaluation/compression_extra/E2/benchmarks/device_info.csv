@@ -1,0 +1,11 @@
+property,value
+platform,Windows-10-10.0.26200-SP0
+processor,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+logical CPUs,16
+torch CPU threads,10
+RAM (GB),15.7
+GPU,NVIDIA GeForce RTX 4060 Laptop GPU
+GPU memory (GB),8.0
+CUDA,12.1
+PyTorch,2.5.1+cu121
+device class,LAPTOP CPU/GPU - NOT an edge device

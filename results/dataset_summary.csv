@@ -1,0 +1,16 @@
+Metric,Value
+Total sequences,47
+Structurally invalid folders (excluded),0
+Total frames,759
+Total manual masks,759
+Total GuidedSAM masks,759
+Missing image-mask pairs (all types),0
+Corrupt/unreadable files,0
+Dimension mismatches,0
+Empty manual masks,38
+Empty GuidedSAM masks,38
+"Average foreground ratio (manual, per-frame)",0.040503
+"Median foreground ratio (manual, per-frame)",0.010026
+Most common resolution,"(4608, 2592)"
+Mean Manual-vs-GuidedSAM IoU,0.8344
+Mean Manual-vs-GuidedSAM Dice,0.9038

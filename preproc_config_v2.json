@@ -1,0 +1,378 @@
+{
+  "preproc_version": "v2",
+  "description": "ASH-SAFE preprocessing v2: session-group split, ImageNet normalization, epoch-aware augmentation. Single source of truth; every v2 script reads this file.",
+  "dataset": {
+    "name": "GuidedSAM-Plume",
+    "dataset_version": "v1 (47 annotated sequences, 759 frames)",
+    "primary_target": "gt_manual",
+    "auxiliary_annotation": "gt_GuidedSAM_Plume (comparison only; never used in loss or evaluation)",
+    "expected_sequences": 47,
+    "expected_frames": 759
+  },
+  "paths": {
+    "raw_root": "GuidedSAM-Plume_Dataset",
+    "output_root": "preprocessing_output",
+    "staging_root": "preprocessing_output_v2_staging",
+    "results_dir": "results_preprocess_v2",
+    "archive_dir": "backup/preproc_v1_archive",
+    "metadata_subdir": "metadata",
+    "raw_dirs": {
+      "image": "frames",
+      "manual_mask": "gt_manual",
+      "guidedsam_mask": "gt_GuidedSAM_Plume"
+    }
+  },
+  "image": {
+    "color_mode": "RGB",
+    "target_size": 512,
+    "resize_mode": "aspect_preserving_letterbox",
+    "letterbox_alignment": "center (top=(S-h)//2, left=(S-w)//2)",
+    "image_interpolation": "bilinear",
+    "pad_value_image": 0,
+    "format": "png",
+    "dtype": "uint8"
+  },
+  "mask": {
+    "mask_threshold": 127,
+    "threshold_rule": "foreground iff raw_value > mask_threshold, binarized at raw resolution BEFORE resizing",
+    "mask_interpolation": "nearest",
+    "pad_value_mask": 0,
+    "format": "png (mode L, values {0,255})",
+    "foreground_value": 255
+  },
+  "normalization": {
+    "applied_at": "data loading / model input only (PNG files stay RGB uint8)",
+    "scale": 255.0,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "source": "torchvision ImageNet weights (ResNet50_Weights.IMAGENET1K_V2, MobileNet_V3_Large_Weights.IMAGENET1K_V2)"
+  },
+  "augmentation": {
+    "applied_to_splits": [
+      "train"
+    ],
+    "horizontal_flip_prob": 0.5,
+    "vertical_flip_prob": 0.0,
+    "rotation_degrees_max": 10,
+    "scale_range": [
+      0.95,
+      1.05
+    ],
+    "brightness_contrast_prob": 0.5,
+    "brightness_range": [
+      0.85,
+      1.15
+    ],
+    "contrast_range": [
+      0.85,
+      1.15
+    ],
+    "photometric_applied_to": "valid (non-padding) pixels only",
+    "geometric_interpolation": {
+      "image": "bilinear",
+      "mask": "nearest"
+    },
+    "seed_strategy": "random.Random(((base_seed * 1000003) + epoch) * 1000003 + sample_index)",
+    "base_seed": 42,
+    "saved_to_disk": false
+  },
+  "empty_mask": {
+    "definition": "a mask is empty iff its preprocessed (512x512) foreground pixel count == 0",
+    "raw_empty_definition": "no raw pixel > mask_threshold in gt_manual",
+    "ground_truth_modified": false
+  },
+  "split": {
+    "unit": "session_group",
+    "seed": 42,
+    "target_fractions": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "stratify_by": "volcano (site), only where a site has >=3 session groups",
+    "singleton_site_policy": "a site with a single session group is NOT stratified; it is assigned to 'test' and reported as an unseen-site probe",
+    "search": {
+      "restarts": 400,
+      "iterations": 4000
+    }
+  },
+  "grouping": {
+    "description": "Connected components of the link graph: confirmed EXIF gap, name siblings (suffix a/b/c or _bis) corroborated by time or appearance, plausible-mtime gap, strict visual closeness, near-duplicate scenes.",
+    "confirmed_exif_gap_min": 45,
+    "visual_strict_distance": 12,
+    "visual_strict_gap_min": 90,
+    "near_duplicate_distance": 6,
+    "name_sibling_max_exif_gap_min": 90,
+    "name_sibling_max_visual_distance": 30,
+    "visual_descriptor": "per-sequence median of 64x36 RGB thumbnails of the annotated raw frames (mean absolute difference, 0-255 scale)",
+    "threshold_rationale": "Leakage-averse. EXIF-verified Stromboli pairs: median-thumbnail distance ~13 for gaps <=10 min, ~24 for 10-20, ~32 for 20-30, ~40 for 30-45 and ~50-55 across days, so EXIF gaps up to 45 min are linked. Plausible-but-unverified file times (Sabancaya) are linked on time alone within 30 min, because the visual descriptor is dominated by clouds/plume (S26/S27/S28 share a viewpoint 5-23 min apart yet differ by d>=30).",
+    "plausible_mtime_gap_min": 30,
+    "time_reliability_rule": "EXIF DateTimeOriginal = 'exif' (reliable; file mtime agrees within 2 s on all 15 sequences that have it). Without EXIF, file mtime is 'mtime_plausible' only if its year equals the 4-digit year in the sequence name (or the name has no year: Sabancaya); otherwise 'mtime_invalid' (re-encoding/processing time, e.g. 2019 recordings dated 2021/2022, Sakurajima_2023 dated 2024, A2C3 6a-6c dated 2026) and it is ignored."
+  },
+  "validation": {
+    "expect_dimension": [
+      512,
+      512
+    ],
+    "pass_requires_no_FAIL": true
+  },
+  "generated": {
+    "grouping": {
+      "n_groups": 26,
+      "n_multi_sequence_groups": 9,
+      "parameters": {
+        "exif": 45,
+        "weak": 30,
+        "strict": 12,
+        "strict_gap": 90,
+        "dup": 6,
+        "sib_gap": 90,
+        "sib_d": 30
+      },
+      "time_source_counts": {
+        "mtime_plausible": 17,
+        "mtime_invalid": 15,
+        "exif": 15
+      },
+      "sensitivity": [
+        {
+          "setting": "loose (exif15/mtime10/strict8)",
+          "n_groups": 35,
+          "n_multi_sequence_groups": 10,
+          "largest_group_sequences": 3,
+          "largest_group_frames": 50
+        },
+        {
+          "setting": "moderate (exif30/mtime15/strict10)",
+          "n_groups": 30,
+          "n_multi_sequence_groups": 10,
+          "largest_group_sequences": 5,
+          "largest_group_frames": 112
+        },
+        {
+          "setting": "FINAL leakage-averse (exif45/mtime30/strict12)",
+          "n_groups": 26,
+          "n_multi_sequence_groups": 9,
+          "largest_group_sequences": 6,
+          "largest_group_frames": 112
+        }
+      ]
+    },
+    "split": {
+      "splits": {
+        "train": [
+          "Sabancaya_S26",
+          "Sabancaya_S27",
+          "Sabancaya_S28",
+          "Sabancaya_S30",
+          "Sabancaya_S31",
+          "Sabancaya_S35",
+          "Sabancaya_S4",
+          "Sabancaya_S5",
+          "Sabancaya_S6",
+          "Sabancaya_S9",
+          "Sakurajima_2019_Analysis_Allan_P45",
+          "Sakurajima_2019_Analysis_Allan_P47",
+          "Sakurajima_2019_Paper_Carolina_I",
+          "Sakurajima_2019_Paper_Carolina_I_bis",
+          "Sakurajima_2023_SAK4",
+          "Sakurajima_2023_SAK5",
+          "Stromboli_2025_A2C3_STR-20250922_1",
+          "Stromboli_2025_A2C3_STR-20250924_4a",
+          "Stromboli_2025_A2C3_STR-20250924_4b",
+          "Stromboli_2025_A2C3_STR-20250926_6a",
+          "Stromboli_2025_A2C3_STR-20250926_6b",
+          "Stromboli_2025_A2C3_STR-20250926_6c",
+          "Stromboli_2025_Sniffer only_STR-20250926_10",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_1a",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_1b",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_2",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_3a",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_3b",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250924_6a",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250924_6b"
+        ],
+        "val": [
+          "Sabancaya_S11",
+          "Sabancaya_S48",
+          "Sabancaya_S49",
+          "Sakurajima_2023_SAK1",
+          "Sakurajima_2023_SAK3",
+          "Stromboli_2025_A2C3_STR-20250923_2",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_5",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250924_8"
+        ],
+        "test": [
+          "Eyjafjallajokull_2010",
+          "Sabancaya_S1",
+          "Sabancaya_S39",
+          "Sabancaya_S40",
+          "Sabancaya_S41",
+          "Sakurajima_2019_Analysis_Allan_P1",
+          "Sakurajima_2019_Analysis_Allan_P10",
+          "Stromboli_2025_A2C3_STR-20250924_3",
+          "Stromboli_2025_Sniffer only_STR-20250921_2"
+        ]
+      },
+      "session_groups": {
+        "G01": [
+          "Eyjafjallajokull_2010"
+        ],
+        "G02": [
+          "Sabancaya_S1"
+        ],
+        "G03": [
+          "Sabancaya_S11"
+        ],
+        "G04": [
+          "Sabancaya_S26",
+          "Sabancaya_S27",
+          "Sabancaya_S28",
+          "Sabancaya_S30",
+          "Sabancaya_S31",
+          "Sabancaya_S35"
+        ],
+        "G05": [
+          "Sabancaya_S39",
+          "Sabancaya_S40",
+          "Sabancaya_S41"
+        ],
+        "G06": [
+          "Sabancaya_S4",
+          "Sabancaya_S5",
+          "Sabancaya_S6",
+          "Sabancaya_S9"
+        ],
+        "G07": [
+          "Sabancaya_S48",
+          "Sabancaya_S49"
+        ],
+        "G08": [
+          "Sakurajima_2019_Analysis_Allan_P1"
+        ],
+        "G09": [
+          "Sakurajima_2019_Analysis_Allan_P10"
+        ],
+        "G10": [
+          "Sakurajima_2019_Analysis_Allan_P45",
+          "Sakurajima_2019_Paper_Carolina_I",
+          "Sakurajima_2019_Paper_Carolina_I_bis"
+        ],
+        "G11": [
+          "Sakurajima_2019_Analysis_Allan_P47"
+        ],
+        "G12": [
+          "Sakurajima_2023_SAK1"
+        ],
+        "G13": [
+          "Sakurajima_2023_SAK3"
+        ],
+        "G14": [
+          "Sakurajima_2023_SAK4"
+        ],
+        "G15": [
+          "Sakurajima_2023_SAK5"
+        ],
+        "G16": [
+          "Stromboli_2025_A2C3_STR-20250922_1"
+        ],
+        "G17": [
+          "Stromboli_2025_A2C3_STR-20250923_2"
+        ],
+        "G18": [
+          "Stromboli_2025_A2C3_STR-20250924_3"
+        ],
+        "G19": [
+          "Stromboli_2025_A2C3_STR-20250924_4a",
+          "Stromboli_2025_A2C3_STR-20250924_4b"
+        ],
+        "G20": [
+          "Stromboli_2025_A2C3_STR-20250926_6a",
+          "Stromboli_2025_A2C3_STR-20250926_6b",
+          "Stromboli_2025_A2C3_STR-20250926_6c"
+        ],
+        "G21": [
+          "Stromboli_2025_Sniffer only_STR-20250921_2"
+        ],
+        "G22": [
+          "Stromboli_2025_Sniffer only_STR-20250926_10"
+        ],
+        "G23": [
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_1a",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_1b",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_2",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_3a",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_3b"
+        ],
+        "G24": [
+          "Stromboli_2025_Sniffer+UV camera_STR-20250923_5"
+        ],
+        "G25": [
+          "Stromboli_2025_Sniffer+UV camera_STR-20250924_6a",
+          "Stromboli_2025_Sniffer+UV camera_STR-20250924_6b"
+        ],
+        "G26": [
+          "Stromboli_2025_Sniffer+UV camera_STR-20250924_8"
+        ]
+      },
+      "counts": {
+        "train": {
+          "sequences": 30,
+          "groups": 12,
+          "frames": 525
+        },
+        "val": {
+          "sequences": 8,
+          "groups": 7,
+          "frames": 116
+        },
+        "test": {
+          "sequences": 9,
+          "groups": 7,
+          "frames": 118
+        }
+      },
+      "artifacts": {
+        "grouping_links_final_vs_moderate.csv": "bd28b6bb214335908e7432d7f39426c4505ed43626fcdcd8382d5b29aa0ad5c4",
+        "grouping_sensitivity.csv": "64d28f9f06c53df1bea374b94b7acdec0b07f6cf96ab941dce5396e5fd9bc1eb",
+        "session_group_links.csv": "c87485d215bcb93f96e31e301e662c36bb5c8eb18cb8926a77216d05b8090468",
+        "session_group_mapping.csv": "f0f095377698655b91ab689aa1d3213d8729c486daa5c0836edfc68039fbafcf",
+        "splits_v2.json": "31a5b2e6b900a49ad0166c30df5ee21c3311b506e948ba69b9e5559122d41ea6",
+        "test_sequences_v2.txt": "a00f1efabaf1a57355d834f14b2471de8c2a32af2dddf811fbcbc5c7b9b19ed9",
+        "train_sequences_v2.txt": "9b8d91f3d6ba39871065b5d3d5d63b3876bd2e2e57694b865364ff507de89f6c",
+        "v1_cross_split_groups.csv": "e742ed3c48cd8818a95b18a021cd9877fbabbbc281c84d0ca2dc01e8d84d6e53",
+        "val_sequences_v2.txt": "71fbb79b24752c50c9d8b6183aee1672ed56d330b5c7e2c794ef76a090517e7b"
+      }
+    },
+    "output": {
+      "files": {
+        "train/images": 525,
+        "train/masks": 525,
+        "train/guidedsam_masks": 525,
+        "val/images": 116,
+        "val/masks": 116,
+        "val/guidedsam_masks": 116,
+        "test/images": 118,
+        "test/masks": 118,
+        "test/guidedsam_masks": 118
+      },
+      "metadata_sha256": {
+        "failed_samples_v2.csv": "9a805d3e8f4c15c721cf9b60bc86ef39211b847fbd7e3d74241d9ca159cb5088",
+        "preprocessing_manifest_v2.csv": "69205ccfb96a1485419bd337b1e3eb2c4abfd224442423f37deca11b72744b6e",
+        "test_metadata_v2.csv": "9ba98024bed37ab1400887cb9cff44be72963702d27107b26105098c5701fa38",
+        "train_metadata_v2.csv": "65706ce748e99eab020b5ee4fae4bdac97fcf4e25a3f251fff4aa4b36dc1f56a",
+        "val_metadata_v2.csv": "8c0bc79f2aa3ff39988bef298987efb2d463724d3de8ec2bcfcba8f156c668d3"
+      },
+      "staging_validation_status": "PASS_WITH_WARNINGS",
+      "frozen_at": "2026-11-13T11:47:39"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "spec_id": "K3b_E2",
+  "role": "student",
+  "arch_id": "unet_mnv3",
+  "arm": "K3b",
+  "seed": 42,
+  "weights": {
+    "kd": 0.5,
+    "bt": 0.0,
+    "bg": 0.25
+  },
+  "epochs": 50,
+  "batch_size": 4,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "patience": 10,
+  "amp": true,
+  "freeze_encoder_bn": false,
+  "kd_temperature": 4.0,
+  "threshold": 0.5,
+  "boundary_tolerance_px": 2,
+  "scheduler": "ReduceLROnPlateau(mode=max, factor=0.5, patience=4) on validation Dice (non-empty frames)",
+  "loss": "0.5*BCEWithLogits + 0.5*SoftDice (+ weighted KD / boundary terms)",
+  "augmentation_seed": 42,
+  "subsets": null,
+  "teacher": {
+    "exp_id": "T1_s42",
+    "ckpt_sha": "736544d7fdd20ffe"
+  },
+  "run_kind": "full"
+}

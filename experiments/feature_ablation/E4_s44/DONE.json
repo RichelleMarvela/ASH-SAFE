@@ -1,0 +1,62 @@
+{
+  "exp_id": "E4_s44",
+  "spec_id": "E4",
+  "group": "feature_ablation",
+  "role": "student",
+  "arch_id": "unet_mnv3_handcrafted",
+  "arm": "K0",
+  "seed": 44,
+  "spec_hash": "f3d6a4b742a45a8a",
+  "status": "done",
+  "best_epoch": 29,
+  "epochs_run": 39,
+  "stopped_early": true,
+  "val": {
+    "n_frames": 116,
+    "n_nonempty": 110,
+    "n_empty": 6,
+    "dice": 0.7177743828432126,
+    "iou": 0.6124923151325096,
+    "precision": 0.7104204899208112,
+    "recall": 0.8117709491740573,
+    "f1": 0.7177743828432126,
+    "bf1": 0.6721680615435947,
+    "n_fp_empty": 4,
+    "fp_rate_empty": 0.6666666666666666,
+    "mean_fp_area_empty": 0.009318669637044271
+  },
+  "macro_volcano": {
+    "dice": 0.7326703454123078,
+    "iou": 0.6336888318115966,
+    "precision": 0.7784106967389267,
+    "recall": 0.7920214073617516,
+    "f1": 0.7326703454123078,
+    "bf1": 0.6720237548901605
+  },
+  "macro_group": {
+    "dice": 0.7107348729061067,
+    "iou": 0.6083475464458596,
+    "precision": 0.7636611475704277,
+    "recall": 0.7647143049062584,
+    "f1": 0.7107348729061067,
+    "bf1": 0.6666683886185866
+  },
+  "ckpt_rel": "experiments/feature_ablation/E4_s44/best_checkpoint.pth",
+  "ckpt_sha": "393dd7e5e7f6977f",
+  "identity": {
+    "preproc_version": "v2",
+    "config_hash": "b0be3642c78e8d55",
+    "manifest_hash": "69205ccfb96a1485",
+    "split_fingerprint": "01685b1196a12f96"
+  },
+  "run_kind": "full",
+  "params": 14326529,
+  "gflops": 22.299,
+  "fp32_size_mb": 54.76,
+  "teacher": null,
+  "warnings": [],
+  "peak_gpu_mem_mb": 1140.6181640625,
+  "mean_epoch_seconds": 48.31025641025641,
+  "train_minutes": 31.79,
+  "finished_at": "2026-11-13 15:17:32.991844"
+}

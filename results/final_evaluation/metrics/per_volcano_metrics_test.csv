@@ -1,0 +1,25 @@
+model,volcano,n_frames,n_nonempty,dice,bf1,fp_rate_empty
+Teacher (T1),Eyjafjallajokull,11.0,11.0,0.9316,0.7612,
+Teacher (T1),Sabancaya,22.0,18.0,0.8874,0.8583,0.1667
+Teacher (T1),Sakurajima,16.0,16.0,0.7805,0.6479,
+Teacher (T1),Stromboli,69.0,67.0,0.6948,0.679,0.8333
+Student baseline (E2),Eyjafjallajokull,11.0,11.0,0.8723,0.7154,
+Student baseline (E2),Sabancaya,22.0,18.0,0.8881,0.8293,0.9167
+Student baseline (E2),Sakurajima,16.0,16.0,0.7221,0.6202,
+Student baseline (E2),Stromboli,69.0,67.0,0.6879,0.6613,0.8333
+Student + Standard KD (K1),Eyjafjallajokull,11.0,11.0,0.9151,0.7351,
+Student + Standard KD (K1),Sabancaya,22.0,18.0,0.9047,0.8764,0.5
+Student + Standard KD (K1),Sakurajima,16.0,16.0,0.6701,0.5917,
+Student + Standard KD (K1),Stromboli,69.0,67.0,0.6632,0.6147,1.0
+Student + Boundary-Aware KD (K2),Eyjafjallajokull,11.0,11.0,0.9168,0.7209,
+Student + Boundary-Aware KD (K2),Sabancaya,22.0,18.0,0.8881,0.8426,0.4167
+Student + Boundary-Aware KD (K2),Sakurajima,16.0,16.0,0.6988,0.5869,
+Student + Boundary-Aware KD (K2),Stromboli,69.0,67.0,0.6746,0.6507,1.0
+Student + GT-boundary-only control (K3),Eyjafjallajokull,11.0,11.0,0.8938,0.7237,
+Student + GT-boundary-only control (K3),Sabancaya,22.0,18.0,0.9057,0.8994,0.4167
+Student + GT-boundary-only control (K3),Sakurajima,16.0,16.0,0.6712,0.5973,
+Student + GT-boundary-only control (K3),Stromboli,69.0,67.0,0.6886,0.6845,1.0
+"Student + Std KD + GT boundary, no Teacher boundary (K3b)",Eyjafjallajokull,11.0,11.0,0.8825,0.7124,
+"Student + Std KD + GT boundary, no Teacher boundary (K3b)",Sabancaya,22.0,18.0,0.9122,0.8969,0.25
+"Student + Std KD + GT boundary, no Teacher boundary (K3b)",Sakurajima,16.0,16.0,0.682,0.5812,
+"Student + Std KD + GT boundary, no Teacher boundary (K3b)",Stromboli,69.0,67.0,0.7107,0.6937,0.5

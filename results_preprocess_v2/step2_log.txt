@@ -1,0 +1,19 @@
+[run] 759 frames -> D:\SEM 7\COMVIS\PROJECT\GuidedSAM-Plume_Dataset\preprocessing_output_v2_staging  (target 512x512, threshold >127, split v2)
+   processed 100/759  (2s)
+   processed 200/759  (4s)
+   processed 300/759  (5s)
+   processed 400/759  (10s)
+   processed 500/759  (15s)
+   processed 600/759  (21s)
+   processed 700/759  (26s)
+   processed 759/759  (28s)
+[run] OK: 759   FAILED: 0
+[run] {"preproc_version": "v2", "frames_expected": 759, "frames_ok": 759, "frames_failed": 0, "seconds": 28.5, "raw_empty": 38, "processed_empty": 39, "downsampling_induced_empty": 1, "staging_root": "preprocessing_output_v2_staging"}
+  split  num_sequences  num_session_groups  num_frames  num_empty_frames  num_raw_empty_frames  num_downsampling_induced_empty  pct_empty_frames  mean_foreground_ratio  median_foreground_ratio  min_foreground_ratio  max_foreground_ratio
+   test              9                   7         118                 6                     6                               0              5.08               0.029065                 0.007437                   0.0              0.216618
+  train             30                  12         525                27                    26                               1              5.14               0.021433                 0.005672                   0.0              0.195034
+    val              8                   7         116                 6                     6                               0              5.17               0.021791                 0.004305                   0.0              0.141830
+overall             47                  26         759                39                    38                               1              5.14               0.022674                 0.005600                   0.0              0.216618
+downsampling-induced empty frames:
+ split                                         sequence frame_id  original_manual_foreground_pixels
+train Stromboli_2025_Sniffer+UV camera_STR-20250923_3b    00000                                 55

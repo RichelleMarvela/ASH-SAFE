@@ -1,0 +1,7 @@
+{
+  "purpose": "Phase 2 measurement of ONE real training epoch on the full V2 training split (525 frames), batch size 4, AMP on, num_workers 0, RTX 4060 Laptop 8 GB. 1-epoch pilot runs only (not research results); their folder was deleted afterwards.",
+  "seconds_per_epoch": {"T1_unet_resnet50": 38.1, "E2_unet_mnv3": 25.5, "E4_unet_mnv3_handcrafted": 26.1, "K2_E2_with_teacher_forward": 29.9},
+  "peak_vram_mb": {"T1": 2291, "E2": 1243, "E4": 1302, "K2": 1827},
+  "worst_case_serial_estimate_hours": {"teacher_3_seeds_50_epochs": 1.6, "student_ablation_12_runs_50_epochs": 4.3, "kd_12_runs_50_epochs": 5.0, "total": 10.9},
+  "note": "Estimate assumes NO early stopping (patience 10). Training is CPU-bound (single-thread PNG loading + augmentation), so several processes are run concurrently; protocol and seeds are unchanged."
+}

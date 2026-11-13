@@ -1,0 +1,34 @@
+[validate] root = preprocessing_output_v2_staging
+[PASS        ] dataset manifest consistency: RAW triplets=759 manifest=759 split metadata=759 expected=759; keys identical=True
+[PASS        ] missing image-mask pairs: 0 missing/extra files (images, masks, guidedsam_masks per split vs metadata)
+[PASS        ] corrupt images: 0
+[PASS        ] corrupt masks: 0
+[PASS        ] dimension mismatch / resolution 512x512: 0 frames with image/mask/guidedsam shape != (512,512)
+[PASS        ] image format RGB uint8: 0 frames not RGB uint8
+[PASS        ] mask values only 0 and 255: 0 frames with other values/mode; unique values seen=[0, 255]
+[PASS        ] foreground in padding: manual=0 guidedsam=0 foreground px in padding; non-black padding image px=0
+[PASS        ] duplicate images (pixel md5): 0 duplicate pairs 
+[PASS        ] image/mask equal independent re-derivation from RAW: 759/759 images and 759/759 masks identical to a from-scratch letterbox (bilinear / nearest, pad 0, mask>127 before resize)
+[PASS        ] pixel regression vs v1 (image/mask algorithm unchanged): 759/759 images and 759/759 masks pixel-identical to the v1 archive (only the split directory changed)
+[WARNING     ] mask fidelity after letterbox (back-projection IoU vs raw GT): 721 non-empty frames: median IoU=0.966, p5=0.884; 12 frames < 0.8 and 3 < 0.5 - all of them are tiny plumes (processed fg px: max 62, i.e. < 63 px at 512x512): resolution limit of nearest-neighbour downsampling, not a misalignment
+[PASS        ] empty-mask definition consistent: is_empty in metadata == (preprocessed foreground pixels == 0) for all frames: True; raw-empty=38, processed-empty=39
+[WARNING     ] empty masks after preprocessing (policy): 1 non-empty ground truth became empty after downsampling (documented exception, ground truth NOT modified): Stromboli_2025_Sniffer+UV camera_STR-20250923_3b/00000 (55 raw px)
+[PASS        ] sequence overlap across splits: {'train&val': 0, 'train&test': 0, 'val&test': 0}
+[PASS        ] sequence group overlap across splits: {'train&val': 0, 'train&test': 0, 'val&test': 0}
+[PASS        ] frame overlap across splits: {'train&val': 0, 'train&test': 0, 'val&test': 0}
+[PASS        ] split == config / counts: {'train': '30 seq / 12 groups / 525 frames', 'val': '8 seq / 7 groups / 116 frames', 'test': '9 seq / 7 groups / 118 frames'}
+[PASS        ] every session group lies in exactly one split: max splits per group=1; groups=26; sequences=47
+[PASS        ] split artifacts match config hashes: 10 artifacts checked; mismatching: []
+[PASS        ] residual near-duplicate scenes across splits (visual): 0 same-volcano cross-split sequence pairs with visual distance <= 15 (0 with <= 12); closest: []. Same camera, same crater on different days cannot be removed (see splits_v2.json unresolved_assumptions)
+[PASS        ] cross-split temporal adjacency (EXIF-verified times): 0 same-camera cross-split pairs within 45 min by EXIF []
+[WARNING     ] cross-split temporal adjacency (plausible but unverified file times): 3 same-camera cross-split pairs with file-time gap in (linking limit, 45] min (Sabancaya mtime, not a verified capture time; linking limit is 30 min): [(34.6, 'train', 'Sabancaya_S35', 'test', 'Sabancaya_S39'), (41.9, 'train', 'Sabancaya_S35', 'test', 'Sabancaya_S40'), (42.8, 'test', 'Sabancaya_S41', 'val', 'Sabancaya_S48')]. 15 sequences have invalid file times and cannot be checked this way
+[PASS        ] normalization == pretrained ImageNet weights: config mean/std=[0.485, 0.456, 0.406]/[0.229, 0.224, 0.225]; torchvision 0.20.1+cu121 ResNet50_Weights.IMAGENET1K_V2 and MobileNet_V3_Large_Weights.IMAGENET1K_V2 transforms identical: True
+[PASS        ] normalization not baked into files: PNG files are RGB uint8; normalization applied only in the loader
+[PASS        ] validation augmentation disabled: augment=False; identical across epochs and equal to plain normalized PNG; augment=True raises ValueError: True
+[PASS        ] test augmentation disabled: augment=False; identical across epochs and equal to plain normalized PNG; augment=True raises ValueError: True
+[PASS        ] augmentation varies per epoch / reproducible / workers: 14 augmentation tests, 0 failures (report root: preprocessing_output_v2_staging)
+[PASS        ] augmentation leakage: augmentation only configured for train, nothing augmented saved to disk (no extra files in any split directory)
+[NOT VERIFIED] configuration consistency: no config snapshot in the output metadata yet (written at finalize)
+
+[validate] OVERALL PASS_WITH_WARNINGS  {'PASS': 26, 'WARNING': 3, 'FAIL': 0, 'NOT VERIFIED': 1}
+[validate] reports written to D:\SEM 7\COMVIS\PROJECT\GuidedSAM-Plume_Dataset\results_preprocess_v2 and preprocessing_output_v2_staging\metadata

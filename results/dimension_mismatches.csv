@@ -1,0 +1,1 @@
+sequence,frame_id,image_size,manual_mask_size,guidedsam_mask_size,mismatch_manual,mismatch_guidedsam

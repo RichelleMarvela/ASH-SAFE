@@ -1,0 +1,7 @@
+group,sequences,v1_splits
+G04,"['Sabancaya_S26', 'Sabancaya_S27', 'Sabancaya_S28', 'Sabancaya_S30', 'Sabancaya_S31', 'Sabancaya_S35']","['test', 'train', 'val']"
+G06,"['Sabancaya_S4', 'Sabancaya_S5', 'Sabancaya_S6', 'Sabancaya_S9']","['train', 'val']"
+G07,"['Sabancaya_S48', 'Sabancaya_S49']","['train', 'val']"
+G20,"['Stromboli_2025_A2C3_STR-20250926_6a', 'Stromboli_2025_A2C3_STR-20250926_6b', 'Stromboli_2025_A2C3_STR-20250926_6c']","['train', 'val']"
+G23,"['Stromboli_2025_Sniffer+UV camera_STR-20250923_1a', 'Stromboli_2025_Sniffer+UV camera_STR-20250923_1b', 'Stromboli_2025_Sniffer+UV camera_STR-20250923_2', 'Stromboli_2025_Sniffer+UV camera_STR-20250923_3a', 'Stromboli_2025_Sniffer+UV camera_STR-20250923_3b']","['test', 'train']"
+G25,"['Stromboli_2025_Sniffer+UV camera_STR-20250924_6a', 'Stromboli_2025_Sniffer+UV camera_STR-20250924_6b']","['test', 'train']"

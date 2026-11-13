@@ -1,0 +1,62 @@
+{
+  "exp_id": "K3_E2_s43",
+  "spec_id": "K3_E2",
+  "group": "knowledge_distillation",
+  "role": "student",
+  "arch_id": "unet_mnv3",
+  "arm": "K3",
+  "seed": 43,
+  "spec_hash": "c54b7e736cc96544",
+  "status": "done",
+  "best_epoch": 44,
+  "epochs_run": 50,
+  "stopped_early": false,
+  "val": {
+    "n_frames": 116,
+    "n_nonempty": 110,
+    "n_empty": 6,
+    "dice": 0.7110072561624375,
+    "iou": 0.613531868041239,
+    "precision": 0.7534209841015664,
+    "recall": 0.7957283280620521,
+    "f1": 0.7110072561624375,
+    "bf1": 0.7072327672080561,
+    "n_fp_empty": 5,
+    "fp_rate_empty": 0.8333333333333334,
+    "mean_fp_area_empty": 0.009253184000651041
+  },
+  "macro_volcano": {
+    "dice": 0.7034049257954723,
+    "iou": 0.6091427394740835,
+    "precision": 0.8215944662808425,
+    "recall": 0.7465905968315005,
+    "f1": 0.7034049257954723,
+    "bf1": 0.6750287053630255
+  },
+  "macro_group": {
+    "dice": 0.6988254122137451,
+    "iou": 0.6027770421171328,
+    "precision": 0.8068564358229604,
+    "recall": 0.7445203013043257,
+    "f1": 0.6988254122137451,
+    "bf1": 0.6845760460638878
+  },
+  "ckpt_rel": "experiments/knowledge_distillation/K3_E2_s43/best_checkpoint.pth",
+  "ckpt_sha": "42a1306c15860a61",
+  "identity": {
+    "preproc_version": "v2",
+    "config_hash": "b0be3642c78e8d55",
+    "manifest_hash": "69205ccfb96a1485",
+    "split_fingerprint": "01685b1196a12f96"
+  },
+  "run_kind": "full",
+  "params": 14323729,
+  "gflops": 22.099,
+  "fp32_size_mb": 54.749,
+  "teacher": null,
+  "warnings": [],
+  "peak_gpu_mem_mb": 1085.810546875,
+  "mean_epoch_seconds": 37.376,
+  "train_minutes": 31.6,
+  "finished_at": "2026-11-13 17:20:07.927603"
+}

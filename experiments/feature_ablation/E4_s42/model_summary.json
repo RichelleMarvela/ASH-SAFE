@@ -1,0 +1,15 @@
+{
+  "arch_id": "unet_mnv3_handcrafted",
+  "encoder_name": "mobilenet_v3_large",
+  "aux": "handcrafted",
+  "decoder": "standard",
+  "total_params": 14326529,
+  "trainable_params": 14326529,
+  "fp32_size_mb": 54.76,
+  "gflops_fwd_512": 22.299,
+  "gmacs_fwd_512": 11.149,
+  "flops_tool": "torch.utils.flop_counter.FlopCounterMode (2*MACs; conv/matmul only), CPU, 1x3x512x512",
+  "input_resolution": 512,
+  "arch_fingerprint": "0cbadff91996155c",
+  "pretrained_loaded": false
+}

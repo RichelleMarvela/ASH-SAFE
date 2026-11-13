@@ -1,0 +1,45 @@
+[triplets] discovered from RAW: 759 frames / 47 sequences; identical to v1 manifest keys: True
+[balance] per-frame raw foreground ratio computed (median 0.0100, mean 0.0403)
+[time] sequences with EXIF DateTimeOriginal: 15/47; max |mtime-EXIF| over those: 2.0s
+[time] time_source counts: {'mtime_plausible': 17, 'mtime_invalid': 15, 'exif': 15}
+[grouping] links in FINAL but not in the moderate setting: 10
+                                           seq_a                                            seq_b  gap_min  visual_dist                                                                                              evidence
+                                   Sabancaya_S26                                    Sabancaya_S28     23.4        39.21                                    mtime_gap=23.4min<=30 (file time plausible, unverified; time-only)
+                                   Sabancaya_S27                                    Sabancaya_S28     17.9        53.49                                    mtime_gap=17.9min<=30 (file time plausible, unverified; time-only)
+                                   Sabancaya_S28                                    Sabancaya_S30     20.8        52.33                                    mtime_gap=20.8min<=30 (file time plausible, unverified; time-only)
+                                   Sabancaya_S28                                    Sabancaya_S31     27.0        49.61                                    mtime_gap=27.0min<=30 (file time plausible, unverified; time-only)
+                                   Sabancaya_S31                                    Sabancaya_S35     27.8        10.67 mtime_gap=27.8min<=30 (file time plausible, unverified; time-only); visual_d=10.7<=12&gap=27.8min<=90
+                                   Sabancaya_S39                                    Sabancaya_S41     16.0        23.63                                    mtime_gap=16.0min<=30 (file time plausible, unverified; time-only)
+                                    Sabancaya_S6                                     Sabancaya_S9     25.8        18.66                                    mtime_gap=25.8min<=30 (file time plausible, unverified; time-only)
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1a Stromboli_2025_Sniffer+UV camera_STR-20250923_3a     40.6        36.36                                                                                  exif_gap=40.6min<=45
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b Stromboli_2025_Sniffer+UV camera_STR-20250923_3a     36.9        36.16                                                                                  exif_gap=36.9min<=45
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b Stromboli_2025_Sniffer+UV camera_STR-20250923_3b     43.1        48.57                                                                                  exif_gap=43.1min<=45
+[grouping] threshold sensitivity
+                                        setting  n_groups  n_multi_sequence_groups  largest_group_sequences  largest_group_frames
+                loose (exif15/mtime10/strict8)        35                       10                        3                    50
+            moderate (exif30/mtime15/strict10)        30                       10                        5                   112
+FINAL leakage-averse (exif45/mtime30/strict12)        26                        9                        6                   112
+[split] session groups: 26 | sites with >=3 groups (stratified): ['Sabancaya', 'Sakurajima', 'Stromboli'] | singleton-site (unstratified): ['Eyjafjallajokull']
+[split] best cost 0.5069 (seed 42)
+
+[split] counts: {"train": {"sequences": 30, "groups": 12, "frames": 525}, "val": {"sequences": 8, "groups": 7, "frames": 116}, "test": {"sequences": 9, "groups": 7, "frames": 118}}
+                        seqs  groups  frames
+split volcano                               
+test  Eyjafjallajokull     1       1      11
+      Sabancaya            4       2      22
+      Sakurajima           2       2      16
+      Stromboli            2       2      69
+train Sabancaya           10       2     159
+      Sakurajima           6       4      81
+      Stromboli           14       6     285
+val   Sabancaya            3       2      30
+      Sakurajima           2       2      20
+      Stromboli            3       3      66
+
+[v1 leakage] session groups that were split across v1 train/val/test: 6
+   G04 ['test', 'train', 'val'] ['Sabancaya_S26', 'Sabancaya_S27', 'Sabancaya_S28', 'Sabancaya_S30', 'Sabancaya_S31', 'Sabancaya_S35']
+   G06 ['train', 'val'] ['Sabancaya_S4', 'Sabancaya_S5', 'Sabancaya_S6', 'Sabancaya_S9']
+   G07 ['train', 'val'] ['Sabancaya_S48', 'Sabancaya_S49']
+   G20 ['train', 'val'] ['li_2025_A2C3_STR-20250926_6a', 'li_2025_A2C3_STR-20250926_6b', 'li_2025_A2C3_STR-20250926_6c']
+   G23 ['test', 'train'] ['er+UV camera_STR-20250923_1a', 'er+UV camera_STR-20250923_1b', 'fer+UV camera_STR-20250923_2', 'er+UV camera_STR-20250923_3a', 'er+UV camera_STR-20250923_3b']
+   G25 ['test', 'train'] ['er+UV camera_STR-20250924_6a', 'er+UV camera_STR-20250924_6b']
