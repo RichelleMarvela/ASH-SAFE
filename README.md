@@ -3,9 +3,9 @@
 Computer Vision course project, Bina Nusantara University.
 
 **Team members**
-- Richelle Marvela
-- Hania Nayma Zahra
-- Stevina Dwicahya Budi
+- Richelle Marvela - 2702208543
+- Hania Nayma Zahra - 2702375683
+- Stevina Dwicahya Budi - 2702240771
 
 **Contents**
 1. [Introduction](#1-introduction)

@@ -26,3 +26,6 @@ venv/
 
 # --- markdown reports/readmes not wanted in the repo (per owner) ---
 *.md
+
+# --- paper drafting folder (kept local, not pushed) ---
+paper/
