@@ -1,0 +1,6 @@
+volcano,sequences,frames,empty,frames_per_seq_min,frames_per_seq_median,frames_per_seq_max,pct_of_frames,pct_empty
+Stromboli,19.0,420.0,20.0,13.0,21.0,48.0,55.3,4.8
+Sabancaya,17.0,211.0,17.0,3.0,10.0,28.0,27.8,8.1
+Sakurajima,10.0,117.0,1.0,6.0,11.0,23.0,15.4,0.9
+Eyjafjallajokull,1.0,11.0,0.0,11.0,11.0,11.0,1.4,0.0
+TOTAL,47.0,759.0,38.0,3.0,17.0,48.0,100.0,5.0

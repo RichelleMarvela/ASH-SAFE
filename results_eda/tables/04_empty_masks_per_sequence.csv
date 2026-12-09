@@ -1,0 +1,37 @@
+sequence,volcano,empty_frames,frame_ids,sequence_frames,pct_of_sequence
+Sabancaya_S1,Sabancaya,1,00000,4,25.0
+Sabancaya_S11,Sabancaya,1,00000,4,25.0
+Sabancaya_S26,Sabancaya,1,00000,4,25.0
+Sabancaya_S27,Sabancaya,1,00000,3,33.3
+Sabancaya_S28,Sabancaya,1,00000,4,25.0
+Sabancaya_S30,Sabancaya,1,00000,24,4.2
+Sabancaya_S31,Sabancaya,1,00000,18,5.6
+Sabancaya_S35,Sabancaya,1,00000,21,4.8
+Sabancaya_S39,Sabancaya,1,00000,4,25.0
+Sabancaya_S4,Sabancaya,1,00000,20,5.0
+Sabancaya_S40,Sabancaya,1,00000,4,25.0
+Sabancaya_S41,Sabancaya,1,00000,10,10.0
+Sabancaya_S48,Sabancaya,1,00000,17,5.9
+Sabancaya_S49,Sabancaya,1,00000,9,11.1
+Sabancaya_S5,Sabancaya,1,00000,22,4.5
+Sabancaya_S6,Sabancaya,1,00000,28,3.6
+Sabancaya_S9,Sabancaya,1,00000,15,6.7
+Sakurajima_2023_SAK5,Sakurajima,1,00000,13,7.7
+Stromboli_2025_A2C3_STR-20250922_1,Stromboli,1,00000,21,4.8
+Stromboli_2025_A2C3_STR-20250923_2,Stromboli,1,00000,21,4.8
+Stromboli_2025_A2C3_STR-20250924_3,Stromboli,1,00000,48,2.1
+Stromboli_2025_A2C3_STR-20250924_4a,Stromboli,1,00000,24,4.2
+Stromboli_2025_A2C3_STR-20250924_4b,Stromboli,1,00000,24,4.2
+Stromboli_2025_A2C3_STR-20250926_6a,Stromboli,1,00000,13,7.7
+Stromboli_2025_A2C3_STR-20250926_6b,Stromboli,2,"00000, 00001",19,10.5
+Stromboli_2025_A2C3_STR-20250926_6c,Stromboli,2,"00000, 00001",14,14.3
+Stromboli_2025_Sniffer only_STR-20250921_2,Stromboli,1,00000,21,4.8
+Stromboli_2025_Sniffer only_STR-20250926_10,Stromboli,1,00000,13,7.7
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1a,Stromboli,1,00000,24,4.2
+Stromboli_2025_Sniffer+UV camera_STR-20250923_1b,Stromboli,1,00000,24,4.2
+Stromboli_2025_Sniffer+UV camera_STR-20250923_2,Stromboli,1,00000,24,4.2
+Stromboli_2025_Sniffer+UV camera_STR-20250923_3a,Stromboli,1,00000,19,5.3
+Stromboli_2025_Sniffer+UV camera_STR-20250923_5,Stromboli,1,00000,21,4.8
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6a,Stromboli,1,00000,24,4.2
+Stromboli_2025_Sniffer+UV camera_STR-20250924_6b,Stromboli,1,00000,21,4.8
+Stromboli_2025_Sniffer+UV camera_STR-20250924_8,Stromboli,1,00000,24,4.2

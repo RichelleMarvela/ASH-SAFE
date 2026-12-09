@@ -1,0 +1,16 @@
+check,status,detail
+every frame has image + both masks,PASS,0 discovery issues
+all files readable,PASS,0 frames could not be measured
+image / mask resolutions identical,PASS,0 frames with a size mismatch
+masks stored losslessly,WARN,63.4 % of gt_manual masks are JPEG (non-binary edge pixels; handled by the >127 rule)
+masks are strictly binary (0/255),WARN,up to 22 distinct values in one mask; 0.040 % of pixels are neither 0 nor 255
+empty masks,WARN,38 of 759 frames (5.0 %) have an empty gt_manual mask; need FP-rate reporting
+masks lost by resizing to 512 px,WARN,1 non-empty masks become empty at 512 px
+tiny plumes (<0.2 % of image),WARN,121 frames; hard to segment and fragile under resizing
+volcano balance,WARN,Stromboli = 55 % of all frames; smallest volcano = Eyjafjallajokull (1.4 %)
+pixel class balance,WARN,plume = 2.16 % of pixels (strong foreground/background imbalance)
+annotation agreement manual vs GuidedSAM,PASS,"mean Dice 0.907, 5th percentile 0.738"
+fragmented masks,PASS,0.6 % of non-empty masks have more than one component
+plume cut by image border,PASS,4.0 % of non-empty frames touch the border
+temporal dependence between frames,WARN,frames come from 47 sequences (median 17 frames each); 78 % of plume-size variance is between sequences -> frames are not independent samples
+split covers every volcano,WARN,volcanoes missing from a split: Eyjafjallajokull

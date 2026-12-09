@@ -1,0 +1,122 @@
+{
+  "created": "2026-12-01 20:14:47.776273",
+  "dataset_root": "D:\\SEM 7\\COMVIS\\PROJECT\\GuidedSAM-Plume_Dataset\\GuidedSAM-Plume_Dataset",
+  "n_frames": 759,
+  "n_sequences": 47,
+  "n_volcanoes": 4,
+  "frames_per_volcano": {
+    "Stromboli": 420,
+    "Sabancaya": 211,
+    "Sakurajima": 117,
+    "Eyjafjallajokull": 11
+  },
+  "raw_empty": 38,
+  "empty_after_512": 39,
+  "downsample_induced_empty": 1,
+  "plume_ratio": {
+    "median": 0.0108851889360425,
+    "mean": 0.042430213416164875,
+    "p5": 0.0004995840567129,
+    "p95": 0.1917356288580247
+  },
+  "size_classes": {
+    "small (0.2-1%)": 223,
+    "medium (1-5%)": 200,
+    "large (>=5%)": 177,
+    "tiny (<0.2%)": 121,
+    "empty": 38
+  },
+  "pixel_foreground_pct": 2.1616618258283524,
+  "manual_vs_guidedsam_dice_mean": 0.9066546866148218,
+  "checklist": [
+    {
+      "check": "every frame has image + both masks",
+      "status": "PASS",
+      "detail": "0 discovery issues"
+    },
+    {
+      "check": "all files readable",
+      "status": "PASS",
+      "detail": "0 frames could not be measured"
+    },
+    {
+      "check": "image / mask resolutions identical",
+      "status": "PASS",
+      "detail": "0 frames with a size mismatch"
+    },
+    {
+      "check": "masks stored losslessly",
+      "status": "WARN",
+      "detail": "63.4 % of gt_manual masks are JPEG (non-binary edge pixels; handled by the >127 rule)"
+    },
+    {
+      "check": "masks are strictly binary (0/255)",
+      "status": "WARN",
+      "detail": "up to 22 distinct values in one mask; 0.040 % of pixels are neither 0 nor 255"
+    },
+    {
+      "check": "empty masks",
+      "status": "WARN",
+      "detail": "38 of 759 frames (5.0 %) have an empty gt_manual mask; need FP-rate reporting"
+    },
+    {
+      "check": "masks lost by resizing to 512 px",
+      "status": "WARN",
+      "detail": "1 non-empty masks become empty at 512 px"
+    },
+    {
+      "check": "tiny plumes (<0.2 % of image)",
+      "status": "WARN",
+      "detail": "121 frames; hard to segment and fragile under resizing"
+    },
+    {
+      "check": "volcano balance",
+      "status": "WARN",
+      "detail": "Stromboli = 55 % of all frames; smallest volcano = Eyjafjallajokull (1.4 %)"
+    },
+    {
+      "check": "pixel class balance",
+      "status": "WARN",
+      "detail": "plume = 2.16 % of pixels (strong foreground/background imbalance)"
+    },
+    {
+      "check": "annotation agreement manual vs GuidedSAM",
+      "status": "PASS",
+      "detail": "mean Dice 0.907, 5th percentile 0.738"
+    },
+    {
+      "check": "fragmented masks",
+      "status": "PASS",
+      "detail": "0.6 % of non-empty masks have more than one component"
+    },
+    {
+      "check": "plume cut by image border",
+      "status": "PASS",
+      "detail": "4.0 % of non-empty frames touch the border"
+    },
+    {
+      "check": "temporal dependence between frames",
+      "status": "WARN",
+      "detail": "frames come from 47 sequences (median 17 frames each); 78 % of plume-size variance is between sequences -> frames are not independent samples"
+    },
+    {
+      "check": "split covers every volcano",
+      "status": "WARN",
+      "detail": "volcanoes missing from a split: Eyjafjallajokull"
+    }
+  ],
+  "findings": [
+    "**Size of the dataset.** 759 annotated frames in 47 sequences from 4 volcanoes (Stromboli: 420 frames / 19 seq., Sabancaya: 211 frames / 17 seq., Sakurajima: 117 frames / 10 seq., Eyjafjallajokull: 11 frames / 1 seq.).",
+    "**Imbalance between volcanoes.** Stromboli contributes 55 % of all frames; Eyjafjallajokull only 11 frames (1.4 %, 1 sequence(s)).",
+    "**Image formats.** Source resolutions: 4608x2592 (420 frames), 1920x1080 (328 frames), 1440x810 (11 frames). All have the same aspect ratio (1.78), so the 512 px letterbox adds the same padding to every frame.",
+    "**Empty masks.** 38 of 759 frames (5.0 %) have an empty gt_manual mask; most are in Stromboli (20) and Sabancaya (17); they fall in 36 sequences and 36 of them are the first frame of a sequence. Dice/IoU/BF1 are undefined on them, so a false-positive rate is needed.",
+    "**Plume size.** Median plume = 1.09 % of the image (mean 4.24 %, 5th-95th percentile 0.05 % - 19.2 %). The distribution is strongly right-skewed: 121 tiny (<0.2 %), 223 small (0.2-1 %), 200 medium (1-5 %), 177 large (>=5 %) frames. Largest median plumes: Eyjafjallajokull (35.75 %); smallest: Stromboli (0.46 %).",
+    "**Class imbalance at pixel level.** Plume = 2.16 % of all pixels (about 1 : 46 foreground : background), so plain pixel accuracy would be meaningless and overlap metrics (Dice / IoU / Boundary-F1) are required.",
+    "**Resolution limit.** 1 non-empty mask(s) disappear completely when resized to 512 px and 83 frames have fewer than 100 foreground pixels at 512 px (median plume = 1609 px).",
+    "**Annotation quality.** 481 of 759 manual masks are JPEG files (63 %), giving up to 22 distinct grey values in one mask (handled by the >127 rule; changing the threshold to >0 changes plume size by a median of 1.05 %). Manual vs GuidedSAM agreement: mean Dice 0.907 (5th percentile 0.738).",
+    "**Plume position and shape.** Median centroid at x = 0.47, y = 0.67 (0 = top/left); 4 % of plumes touch an image border; 1 % of masks have more than one component.",
+    "**Appearance.** 25 % of non-empty frames have a plume-background luminance difference below 10 grey levels (low-contrast / diffuse plumes); brightness differs between volcanoes (median image brightness 116-132).",
+    "**Temporal dependence.** 78 % of the variance of plume size is between sequences; frames inside a sequence are highly correlated, so the effective sample size is closer to the number of sequences (47) than to the number of frames (759).",
+    "**Split.** train / val / test = 525 / 116 / 118 frames (30 seq., 8 seq., 9 seq.); the test split has 6 empty frames and its largest session group (G18, Stromboli) holds 41 % of the test frames; volcanoes not present in train: Eyjafjallajokull."
+  ]
+}

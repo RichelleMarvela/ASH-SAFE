@@ -1,0 +1,5 @@
+volcano,bbox_w_median,bbox_h_median,bbox_fill_median,centroid_x_median,centroid_y_median,touches_top_pct,touches_any_border_pct,boundary_ratio_median,components_median,pct_frames_multi_component
+Stromboli,0.064,0.132,0.549,0.421,0.736,1.253,1.25,0.163,1.0,0.0
+Sabancaya,0.13,0.326,0.547,0.733,0.561,0.515,0.515,0.094,1.0,2.062
+Sakurajima,0.407,0.417,0.578,0.485,0.59,0.862,10.345,0.044,1.0,0.0
+Eyjafjallajokull,0.869,0.76,0.54,0.656,0.439,27.273,100.0,0.025,1.0,0.0

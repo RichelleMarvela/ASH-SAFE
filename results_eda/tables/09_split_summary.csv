@@ -1,0 +1,4 @@
+split,sequences,session_groups,frames,empty,median_plume_pct,mean_plume_pct,tiny_plumes,pct_of_frames
+train,30,12,525,26,1.11935763888888,4.008469989291636,84,69.2
+val,8,7,116,6,0.78119976530349,4.084408599400638,20,15.3
+test,9,7,118,6,1.4750804090042,5.443811756382959,17,15.5

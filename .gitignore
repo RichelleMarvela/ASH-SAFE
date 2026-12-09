@@ -29,3 +29,6 @@ venv/
 
 # --- paper drafting folder (kept local, not pushed) ---
 paper/
+
+# --- ASH-SAFE demo: external VIGIA images (mixed licences, non-commercial; do not redistribute) ---
+ASH_SAFE_DEMO/sample_images/

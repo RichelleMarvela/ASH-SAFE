@@ -1,0 +1,5 @@
+volcano,mean_luma,std_luma_within_image,contrast_median,contrast_abs_median,grad_boundary_median
+Stromboli,139.93,50.92,0.7,26.62,10.67
+Sabancaya,118.52,27.02,15.75,20.84,14.95
+Sakurajima,132.77,39.02,5.29,10.14,7.1
+Eyjafjallajokull,132.33,38.55,-24.71,24.71,12.38
